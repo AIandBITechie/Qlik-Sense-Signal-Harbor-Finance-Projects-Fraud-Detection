@@ -1,0 +1,43 @@
+// Signal Harbor - Qlik Sense Signal Harbor Finance Projects (Fraud Detection)
+// Generated source. Currency USD, source timestamps UTC. No credentials.
+SET ThousandSep=',';
+SET DecimalSep='.';
+SET MoneyThousandSep=',';
+SET MoneyDecimalSep='.';
+SET MoneyFormat='$#,##0.00;-$#,##0.00';
+SET DateFormat='YYYY-MM-DD';
+SET TimestampFormat='YYYY-MM-DDThh:mm:ssZ';
+SET vThreshold=55;
+
+// Replace this with the data connection path shown in your tenant.
+SET vDataPath='lib://DataFiles';
+
+TransactionsSource:
+LOAD * FROM [$(vDataPath)/transactions.csv] (txt, utf8, embedded labels, delimiter is ',', msq);
+
+Accounts:
+LOAD * FROM [$(vDataPath)/accounts.csv] (txt, utf8, embedded labels, delimiter is ',', msq);
+
+Merchants:
+LOAD * FROM [$(vDataPath)/merchants.csv] (txt, utf8, embedded labels, delimiter is ',', msq);
+
+ReplayEvents:
+LOAD * FROM [$(vDataPath)/events.csv] (txt, utf8, embedded labels, delimiter is ',', msq);
+
+IngestionAudit:
+LOAD * FROM [$(vDataPath)/audit.csv] (txt, utf8, embedded labels, delimiter is ',', msq);
+
+Quarantine:
+LOAD RowNumber as QuarantineRowNumber, TransactionID as QuarantineTransactionID, Reason as QuarantineReason FROM [$(vDataPath)/quarantine.csv] (txt, utf8, embedded labels, delimiter is ',', msq);
+
+// History features were computed causally in Python. Recalculate score in Qlik.
+Transactions:
+NoConcatenate LOAD *,
+ RangeMin(100,30*Velocity+20*NewDevice+25*AmountSpike+15*CrossBorder+25*SharedDevice) as QlikRiskScore,
+ Date(Date#([Date],'YYYY-MM-DD')) as PaymentDate,
+ Timestamp(Timestamp#(TimestampUTC,'YYYY-MM-DDThh:mm:ssZ')) as PaymentTimestamp
+Resident TransactionsSource;
+DROP TABLE TransactionsSource;
+// QlikRiskScore must equal RiskScore for every row. Keep both for reconciliation.
+// Fact/Account association only AccountID; Fact/Merchant association only MerchantID.
+// Replay, audit and quarantine are deliberately disconnected global tables.

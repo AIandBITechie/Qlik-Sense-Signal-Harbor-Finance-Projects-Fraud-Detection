@@ -1,0 +1,3726 @@
+{
+  "sheets": [
+    {
+      "qInfo": {
+        "qId": "sh-sheet-finance",
+        "qType": "sheet"
+      },
+      "qMetaDef": {
+        "title": "Finance overview",
+        "description": "Payment volume is not revenue. Pending outcomes are excluded from loss."
+      },
+      "rank": 0,
+      "columns": 24,
+      "rows": 12,
+      "cells": [
+        {
+          "name": "sh-finance-1",
+          "type": "kpi",
+          "col": 0,
+          "row": 0,
+          "colspan": 12,
+          "rowspan": 4,
+          "bounds": {
+            "x": 0.0,
+            "y": 0.0,
+            "width": 50,
+            "height": 33.333333333333336
+          }
+        },
+        {
+          "name": "sh-finance-2",
+          "type": "kpi",
+          "col": 12,
+          "row": 0,
+          "colspan": 12,
+          "rowspan": 4,
+          "bounds": {
+            "x": 50.0,
+            "y": 0.0,
+            "width": 50,
+            "height": 33.333333333333336
+          }
+        },
+        {
+          "name": "sh-finance-3",
+          "type": "linechart",
+          "col": 0,
+          "row": 4,
+          "colspan": 12,
+          "rowspan": 4,
+          "bounds": {
+            "x": 0.0,
+            "y": 33.33333333333333,
+            "width": 50,
+            "height": 33.333333333333336
+          }
+        },
+        {
+          "name": "sh-finance-4",
+          "type": "barchart",
+          "col": 12,
+          "row": 4,
+          "colspan": 12,
+          "rowspan": 4,
+          "bounds": {
+            "x": 50.0,
+            "y": 33.33333333333333,
+            "width": 50,
+            "height": 33.333333333333336
+          }
+        },
+        {
+          "name": "sh-finance-5",
+          "type": "barchart",
+          "col": 0,
+          "row": 8,
+          "colspan": 12,
+          "rowspan": 4,
+          "bounds": {
+            "x": 0.0,
+            "y": 66.66666666666666,
+            "width": 50,
+            "height": 33.333333333333336
+          }
+        },
+        {
+          "name": "sh-finance-6",
+          "type": "table",
+          "col": 12,
+          "row": 8,
+          "colspan": 12,
+          "rowspan": 4,
+          "bounds": {
+            "x": 50.0,
+            "y": 66.66666666666666,
+            "width": 50,
+            "height": 33.333333333333336
+          }
+        }
+      ],
+      "qChildListDef": {
+        "qData": {
+          "title": "/title"
+        }
+      }
+    },
+    {
+      "qInfo": {
+        "qId": "sh-sheet-fraud",
+        "qType": "sheet"
+      },
+      "qMetaDef": {
+        "title": "Fraud center",
+        "description": "Baseline vThreshold=55. A signal is not a confirmed fraud verdict."
+      },
+      "rank": 1,
+      "columns": 24,
+      "rows": 12,
+      "cells": [
+        {
+          "name": "sh-fraud-1",
+          "type": "kpi",
+          "col": 0,
+          "row": 0,
+          "colspan": 12,
+          "rowspan": 4,
+          "bounds": {
+            "x": 0.0,
+            "y": 0.0,
+            "width": 50,
+            "height": 33.333333333333336
+          }
+        },
+        {
+          "name": "sh-fraud-2",
+          "type": "kpi",
+          "col": 12,
+          "row": 0,
+          "colspan": 12,
+          "rowspan": 4,
+          "bounds": {
+            "x": 50.0,
+            "y": 0.0,
+            "width": 50,
+            "height": 33.333333333333336
+          }
+        },
+        {
+          "name": "sh-fraud-3",
+          "type": "kpi",
+          "col": 0,
+          "row": 4,
+          "colspan": 12,
+          "rowspan": 4,
+          "bounds": {
+            "x": 0.0,
+            "y": 33.33333333333333,
+            "width": 50,
+            "height": 33.333333333333336
+          }
+        },
+        {
+          "name": "sh-fraud-4",
+          "type": "kpi",
+          "col": 12,
+          "row": 4,
+          "colspan": 12,
+          "rowspan": 4,
+          "bounds": {
+            "x": 50.0,
+            "y": 33.33333333333333,
+            "width": 50,
+            "height": 33.333333333333336
+          }
+        },
+        {
+          "name": "sh-fraud-5",
+          "type": "barchart",
+          "col": 0,
+          "row": 8,
+          "colspan": 12,
+          "rowspan": 4,
+          "bounds": {
+            "x": 0.0,
+            "y": 66.66666666666666,
+            "width": 50,
+            "height": 33.333333333333336
+          }
+        },
+        {
+          "name": "sh-fraud-6",
+          "type": "table",
+          "col": 12,
+          "row": 8,
+          "colspan": 12,
+          "rowspan": 4,
+          "bounds": {
+            "x": 50.0,
+            "y": 66.66666666666666,
+            "width": 50,
+            "height": 33.333333333333336
+          }
+        }
+      ],
+      "qChildListDef": {
+        "qData": {
+          "title": "/title"
+        }
+      }
+    },
+    {
+      "qInfo": {
+        "qId": "sh-sheet-cases",
+        "qType": "sheet"
+      },
+      "qMetaDef": {
+        "title": "Investigation desk",
+        "description": "Native analysis is read-only. Browser practice notes are not written back to Qlik."
+      },
+      "rank": 2,
+      "columns": 24,
+      "rows": 12,
+      "cells": [
+        {
+          "name": "sh-cases-1",
+          "type": "kpi",
+          "col": 0,
+          "row": 0,
+          "colspan": 12,
+          "rowspan": 4,
+          "bounds": {
+            "x": 0.0,
+            "y": 0.0,
+            "width": 50,
+            "height": 33.333333333333336
+          }
+        },
+        {
+          "name": "sh-cases-2",
+          "type": "kpi",
+          "col": 12,
+          "row": 0,
+          "colspan": 12,
+          "rowspan": 4,
+          "bounds": {
+            "x": 50.0,
+            "y": 0.0,
+            "width": 50,
+            "height": 33.333333333333336
+          }
+        },
+        {
+          "name": "sh-cases-3",
+          "type": "barchart",
+          "col": 0,
+          "row": 4,
+          "colspan": 12,
+          "rowspan": 4,
+          "bounds": {
+            "x": 0.0,
+            "y": 33.33333333333333,
+            "width": 50,
+            "height": 33.333333333333336
+          }
+        },
+        {
+          "name": "sh-cases-4",
+          "type": "barchart",
+          "col": 12,
+          "row": 4,
+          "colspan": 12,
+          "rowspan": 4,
+          "bounds": {
+            "x": 50.0,
+            "y": 33.33333333333333,
+            "width": 50,
+            "height": 33.333333333333336
+          }
+        },
+        {
+          "name": "sh-cases-5",
+          "type": "barchart",
+          "col": 0,
+          "row": 8,
+          "colspan": 12,
+          "rowspan": 4,
+          "bounds": {
+            "x": 0.0,
+            "y": 66.66666666666666,
+            "width": 50,
+            "height": 33.333333333333336
+          }
+        },
+        {
+          "name": "sh-cases-6",
+          "type": "table",
+          "col": 12,
+          "row": 8,
+          "colspan": 12,
+          "rowspan": 4,
+          "bounds": {
+            "x": 50.0,
+            "y": 66.66666666666666,
+            "width": 50,
+            "height": 33.333333333333336
+          }
+        }
+      ],
+      "qChildListDef": {
+        "qData": {
+          "title": "/title"
+        }
+      }
+    },
+    {
+      "qInfo": {
+        "qId": "sh-sheet-policy",
+        "qType": "sheet"
+      },
+      "qMetaDef": {
+        "title": "Detection lab",
+        "description": "Use the Variables panel to change vThreshold. Known outcomes only for precision/recall."
+      },
+      "rank": 3,
+      "columns": 24,
+      "rows": 12,
+      "cells": [
+        {
+          "name": "sh-policy-1",
+          "type": "kpi",
+          "col": 0,
+          "row": 0,
+          "colspan": 12,
+          "rowspan": 4,
+          "bounds": {
+            "x": 0.0,
+            "y": 0.0,
+            "width": 50,
+            "height": 33.333333333333336
+          }
+        },
+        {
+          "name": "sh-policy-2",
+          "type": "kpi",
+          "col": 12,
+          "row": 0,
+          "colspan": 12,
+          "rowspan": 4,
+          "bounds": {
+            "x": 50.0,
+            "y": 0.0,
+            "width": 50,
+            "height": 33.333333333333336
+          }
+        },
+        {
+          "name": "sh-policy-3",
+          "type": "kpi",
+          "col": 0,
+          "row": 4,
+          "colspan": 12,
+          "rowspan": 4,
+          "bounds": {
+            "x": 0.0,
+            "y": 33.33333333333333,
+            "width": 50,
+            "height": 33.333333333333336
+          }
+        },
+        {
+          "name": "sh-policy-4",
+          "type": "kpi",
+          "col": 12,
+          "row": 4,
+          "colspan": 12,
+          "rowspan": 4,
+          "bounds": {
+            "x": 50.0,
+            "y": 33.33333333333333,
+            "width": 50,
+            "height": 33.333333333333336
+          }
+        },
+        {
+          "name": "sh-policy-5",
+          "type": "barchart",
+          "col": 0,
+          "row": 8,
+          "colspan": 12,
+          "rowspan": 4,
+          "bounds": {
+            "x": 0.0,
+            "y": 66.66666666666666,
+            "width": 50,
+            "height": 33.333333333333336
+          }
+        },
+        {
+          "name": "sh-policy-6",
+          "type": "table",
+          "col": 12,
+          "row": 8,
+          "colspan": 12,
+          "rowspan": 4,
+          "bounds": {
+            "x": 50.0,
+            "y": 66.66666666666666,
+            "width": 50,
+            "height": 33.333333333333336
+          }
+        }
+      ],
+      "qChildListDef": {
+        "qData": {
+          "title": "/title"
+        }
+      }
+    },
+    {
+      "qInfo": {
+        "qId": "sh-sheet-devices",
+        "qType": "sheet"
+      },
+      "qMetaDef": {
+        "title": "Device connections",
+        "description": "Retrospective links across selection; score uses causal 24-hour history."
+      },
+      "rank": 4,
+      "columns": 24,
+      "rows": 12,
+      "cells": [
+        {
+          "name": "sh-devices-1",
+          "type": "kpi",
+          "col": 0,
+          "row": 0,
+          "colspan": 12,
+          "rowspan": 4,
+          "bounds": {
+            "x": 0.0,
+            "y": 0.0,
+            "width": 50,
+            "height": 33.333333333333336
+          }
+        },
+        {
+          "name": "sh-devices-2",
+          "type": "kpi",
+          "col": 12,
+          "row": 0,
+          "colspan": 12,
+          "rowspan": 4,
+          "bounds": {
+            "x": 50.0,
+            "y": 0.0,
+            "width": 50,
+            "height": 33.333333333333336
+          }
+        },
+        {
+          "name": "sh-devices-3",
+          "type": "barchart",
+          "col": 0,
+          "row": 4,
+          "colspan": 12,
+          "rowspan": 4,
+          "bounds": {
+            "x": 0.0,
+            "y": 33.33333333333333,
+            "width": 50,
+            "height": 33.333333333333336
+          }
+        },
+        {
+          "name": "sh-devices-4",
+          "type": "barchart",
+          "col": 12,
+          "row": 4,
+          "colspan": 12,
+          "rowspan": 4,
+          "bounds": {
+            "x": 50.0,
+            "y": 33.33333333333333,
+            "width": 50,
+            "height": 33.333333333333336
+          }
+        },
+        {
+          "name": "sh-devices-5",
+          "type": "barchart",
+          "col": 0,
+          "row": 8,
+          "colspan": 12,
+          "rowspan": 4,
+          "bounds": {
+            "x": 0.0,
+            "y": 66.66666666666666,
+            "width": 50,
+            "height": 33.333333333333336
+          }
+        },
+        {
+          "name": "sh-devices-6",
+          "type": "table",
+          "col": 12,
+          "row": 8,
+          "colspan": 12,
+          "rowspan": 4,
+          "bounds": {
+            "x": 50.0,
+            "y": 66.66666666666666,
+            "width": 50,
+            "height": 33.333333333333336
+          }
+        }
+      ],
+      "qChildListDef": {
+        "qData": {
+          "title": "/title"
+        }
+      }
+    },
+    {
+      "qInfo": {
+        "qId": "sh-sheet-stream",
+        "qType": "sheet"
+      },
+      "qMetaDef": {
+        "title": "Event snapshot",
+        "description": "Independent static deduplicated replay dataset, not a streaming Qlik app."
+      },
+      "rank": 5,
+      "columns": 24,
+      "rows": 12,
+      "cells": [
+        {
+          "name": "sh-stream-1",
+          "type": "kpi",
+          "col": 0,
+          "row": 0,
+          "colspan": 12,
+          "rowspan": 4,
+          "bounds": {
+            "x": 0.0,
+            "y": 0.0,
+            "width": 50,
+            "height": 33.333333333333336
+          }
+        },
+        {
+          "name": "sh-stream-2",
+          "type": "kpi",
+          "col": 12,
+          "row": 0,
+          "colspan": 12,
+          "rowspan": 4,
+          "bounds": {
+            "x": 50.0,
+            "y": 0.0,
+            "width": 50,
+            "height": 33.333333333333336
+          }
+        },
+        {
+          "name": "sh-stream-3",
+          "type": "barchart",
+          "col": 0,
+          "row": 4,
+          "colspan": 12,
+          "rowspan": 4,
+          "bounds": {
+            "x": 0.0,
+            "y": 33.33333333333333,
+            "width": 50,
+            "height": 33.333333333333336
+          }
+        },
+        {
+          "name": "sh-stream-4",
+          "type": "barchart",
+          "col": 12,
+          "row": 4,
+          "colspan": 12,
+          "rowspan": 4,
+          "bounds": {
+            "x": 50.0,
+            "y": 33.33333333333333,
+            "width": 50,
+            "height": 33.333333333333336
+          }
+        },
+        {
+          "name": "sh-stream-5",
+          "type": "barchart",
+          "col": 0,
+          "row": 8,
+          "colspan": 12,
+          "rowspan": 4,
+          "bounds": {
+            "x": 0.0,
+            "y": 66.66666666666666,
+            "width": 50,
+            "height": 33.333333333333336
+          }
+        },
+        {
+          "name": "sh-stream-6",
+          "type": "table",
+          "col": 12,
+          "row": 8,
+          "colspan": 12,
+          "rowspan": 4,
+          "bounds": {
+            "x": 50.0,
+            "y": 66.66666666666666,
+            "width": 50,
+            "height": 33.333333333333336
+          }
+        }
+      ],
+      "qChildListDef": {
+        "qData": {
+          "title": "/title"
+        }
+      }
+    },
+    {
+      "qInfo": {
+        "qId": "sh-sheet-trust",
+        "qType": "sheet"
+      },
+      "qMetaDef": {
+        "title": "Data trust",
+        "description": "Audit and quarantine tables are global and disconnected from payment selections."
+      },
+      "rank": 6,
+      "columns": 24,
+      "rows": 12,
+      "cells": [
+        {
+          "name": "sh-trust-1",
+          "type": "kpi",
+          "col": 0,
+          "row": 0,
+          "colspan": 12,
+          "rowspan": 4,
+          "bounds": {
+            "x": 0.0,
+            "y": 0.0,
+            "width": 50,
+            "height": 33.333333333333336
+          }
+        },
+        {
+          "name": "sh-trust-2",
+          "type": "kpi",
+          "col": 12,
+          "row": 0,
+          "colspan": 12,
+          "rowspan": 4,
+          "bounds": {
+            "x": 50.0,
+            "y": 0.0,
+            "width": 50,
+            "height": 33.333333333333336
+          }
+        },
+        {
+          "name": "sh-trust-3",
+          "type": "barchart",
+          "col": 0,
+          "row": 4,
+          "colspan": 12,
+          "rowspan": 4,
+          "bounds": {
+            "x": 0.0,
+            "y": 33.33333333333333,
+            "width": 50,
+            "height": 33.333333333333336
+          }
+        },
+        {
+          "name": "sh-trust-4",
+          "type": "barchart",
+          "col": 12,
+          "row": 4,
+          "colspan": 12,
+          "rowspan": 4,
+          "bounds": {
+            "x": 50.0,
+            "y": 33.33333333333333,
+            "width": 50,
+            "height": 33.333333333333336
+          }
+        },
+        {
+          "name": "sh-trust-5",
+          "type": "barchart",
+          "col": 0,
+          "row": 8,
+          "colspan": 12,
+          "rowspan": 4,
+          "bounds": {
+            "x": 0.0,
+            "y": 66.66666666666666,
+            "width": 50,
+            "height": 33.333333333333336
+          }
+        },
+        {
+          "name": "sh-trust-6",
+          "type": "table",
+          "col": 12,
+          "row": 8,
+          "colspan": 12,
+          "rowspan": 4,
+          "bounds": {
+            "x": 50.0,
+            "y": 66.66666666666666,
+            "width": 50,
+            "height": 33.333333333333336
+          }
+        }
+      ],
+      "qChildListDef": {
+        "qData": {
+          "title": "/title"
+        }
+      }
+    },
+    {
+      "qInfo": {
+        "qId": "sh-sheet-merchant",
+        "qType": "sheet"
+      },
+      "qMetaDef": {
+        "title": "Merchant performance",
+        "description": "Explore exposure by business sector; fictional businesses only."
+      },
+      "rank": 7,
+      "columns": 24,
+      "rows": 12,
+      "cells": [
+        {
+          "name": "sh-merchant-1",
+          "type": "kpi",
+          "col": 0,
+          "row": 0,
+          "colspan": 12,
+          "rowspan": 4,
+          "bounds": {
+            "x": 0.0,
+            "y": 0.0,
+            "width": 50,
+            "height": 33.333333333333336
+          }
+        },
+        {
+          "name": "sh-merchant-2",
+          "type": "kpi",
+          "col": 12,
+          "row": 0,
+          "colspan": 12,
+          "rowspan": 4,
+          "bounds": {
+            "x": 50.0,
+            "y": 0.0,
+            "width": 50,
+            "height": 33.333333333333336
+          }
+        },
+        {
+          "name": "sh-merchant-3",
+          "type": "barchart",
+          "col": 0,
+          "row": 4,
+          "colspan": 12,
+          "rowspan": 4,
+          "bounds": {
+            "x": 0.0,
+            "y": 33.33333333333333,
+            "width": 50,
+            "height": 33.333333333333336
+          }
+        },
+        {
+          "name": "sh-merchant-4",
+          "type": "barchart",
+          "col": 12,
+          "row": 4,
+          "colspan": 12,
+          "rowspan": 4,
+          "bounds": {
+            "x": 50.0,
+            "y": 33.33333333333333,
+            "width": 50,
+            "height": 33.333333333333336
+          }
+        },
+        {
+          "name": "sh-merchant-5",
+          "type": "barchart",
+          "col": 0,
+          "row": 8,
+          "colspan": 12,
+          "rowspan": 4,
+          "bounds": {
+            "x": 0.0,
+            "y": 66.66666666666666,
+            "width": 50,
+            "height": 33.333333333333336
+          }
+        },
+        {
+          "name": "sh-merchant-6",
+          "type": "table",
+          "col": 12,
+          "row": 8,
+          "colspan": 12,
+          "rowspan": 4,
+          "bounds": {
+            "x": 50.0,
+            "y": 66.66666666666666,
+            "width": 50,
+            "height": 33.333333333333336
+          }
+        }
+      ],
+      "qChildListDef": {
+        "qData": {
+          "title": "/title"
+        }
+      }
+    }
+  ],
+  "objects": [
+    {
+      "qInfo": {
+        "qId": "sh-finance-1",
+        "qType": "kpi"
+      },
+      "visualization": "kpi",
+      "title": "Approved volume",
+      "showTitles": true,
+      "qHyperCubeDef": {
+        "qDimensions": [],
+        "qMeasures": [
+          {
+            "qDef": {
+              "qDef": "Sum({<Decision={'Approved'}>} AmountCents)/100",
+              "qLabel": "Approved payment volume",
+              "qNumFormat": {
+                "qType": "M",
+                "qFmt": "$#,##0.00;-$#,##0.00",
+                "qDec": ".",
+                "qThou": ","
+              }
+            }
+          }
+        ],
+        "qMode": "S",
+        "qSuppressZero": false,
+        "qInterColumnSortOrder": [
+          0
+        ],
+        "qInitialDataFetch": [
+          {
+            "qTop": 0,
+            "qLeft": 0,
+            "qWidth": 1,
+            "qHeight": 100
+          }
+        ]
+      }
+    },
+    {
+      "qInfo": {
+        "qId": "sh-finance-2",
+        "qType": "kpi"
+      },
+      "visualization": "kpi",
+      "title": "Confirmed net loss",
+      "showTitles": true,
+      "qHyperCubeDef": {
+        "qDimensions": [],
+        "qMeasures": [
+          {
+            "qDef": {
+              "qDef": "Sum(NetLossCents)/100",
+              "qLabel": "Confirmed net loss",
+              "qNumFormat": {
+                "qType": "M",
+                "qFmt": "$#,##0.00;-$#,##0.00",
+                "qDec": ".",
+                "qThou": ","
+              }
+            }
+          }
+        ],
+        "qMode": "S",
+        "qSuppressZero": false,
+        "qInterColumnSortOrder": [
+          0
+        ],
+        "qInitialDataFetch": [
+          {
+            "qTop": 0,
+            "qLeft": 0,
+            "qWidth": 1,
+            "qHeight": 100
+          }
+        ]
+      }
+    },
+    {
+      "qInfo": {
+        "qId": "sh-finance-3",
+        "qType": "linechart"
+      },
+      "visualization": "linechart",
+      "title": "Daily approved volume and loss",
+      "showTitles": true,
+      "qHyperCubeDef": {
+        "qDimensions": [
+          {
+            "qDef": {
+              "qFieldDefs": [
+                "PaymentDate"
+              ],
+              "qFieldLabels": [
+                "PaymentDate"
+              ],
+              "qSortCriterias": [
+                {
+                  "qSortByAscii": 1
+                }
+              ]
+            },
+            "qNullSuppression": false
+          }
+        ],
+        "qMeasures": [
+          {
+            "qDef": {
+              "qDef": "Sum({<Decision={'Approved'}>} AmountCents)/100",
+              "qLabel": "Approved payment volume",
+              "qNumFormat": {
+                "qType": "M",
+                "qFmt": "$#,##0.00;-$#,##0.00",
+                "qDec": ".",
+                "qThou": ","
+              }
+            }
+          },
+          {
+            "qDef": {
+              "qDef": "Sum(NetLossCents)/100",
+              "qLabel": "Confirmed net loss",
+              "qNumFormat": {
+                "qType": "M",
+                "qFmt": "$#,##0.00;-$#,##0.00",
+                "qDec": ".",
+                "qThou": ","
+              }
+            }
+          }
+        ],
+        "qMode": "S",
+        "qSuppressZero": false,
+        "qInterColumnSortOrder": [
+          0,
+          1,
+          2
+        ],
+        "qInitialDataFetch": [
+          {
+            "qTop": 0,
+            "qLeft": 0,
+            "qWidth": 3,
+            "qHeight": 100
+          }
+        ]
+      }
+    },
+    {
+      "qInfo": {
+        "qId": "sh-finance-4",
+        "qType": "barchart"
+      },
+      "visualization": "barchart",
+      "title": "Approved volume by channel",
+      "showTitles": true,
+      "qHyperCubeDef": {
+        "qDimensions": [
+          {
+            "qDef": {
+              "qFieldDefs": [
+                "Channel"
+              ],
+              "qFieldLabels": [
+                "Channel"
+              ],
+              "qSortCriterias": [
+                {
+                  "qSortByAscii": 1
+                }
+              ]
+            },
+            "qNullSuppression": false
+          }
+        ],
+        "qMeasures": [
+          {
+            "qDef": {
+              "qDef": "Sum({<Decision={'Approved'}>} AmountCents)/100",
+              "qLabel": "Approved payment volume",
+              "qNumFormat": {
+                "qType": "M",
+                "qFmt": "$#,##0.00;-$#,##0.00",
+                "qDec": ".",
+                "qThou": ","
+              }
+            }
+          }
+        ],
+        "qMode": "S",
+        "qSuppressZero": false,
+        "qInterColumnSortOrder": [
+          0,
+          1
+        ],
+        "qInitialDataFetch": [
+          {
+            "qTop": 0,
+            "qLeft": 0,
+            "qWidth": 2,
+            "qHeight": 100
+          }
+        ]
+      },
+      "orientation": "horizontal",
+      "color": {
+        "auto": true
+      }
+    },
+    {
+      "qInfo": {
+        "qId": "sh-finance-5",
+        "qType": "barchart"
+      },
+      "visualization": "barchart",
+      "title": "Recoveries by region",
+      "showTitles": true,
+      "qHyperCubeDef": {
+        "qDimensions": [
+          {
+            "qDef": {
+              "qFieldDefs": [
+                "Region"
+              ],
+              "qFieldLabels": [
+                "Region"
+              ],
+              "qSortCriterias": [
+                {
+                  "qSortByAscii": 1
+                }
+              ]
+            },
+            "qNullSuppression": false
+          }
+        ],
+        "qMeasures": [
+          {
+            "qDef": {
+              "qDef": "Sum(RecoveredCents)/100",
+              "qLabel": "Recovered funds",
+              "qNumFormat": {
+                "qType": "M",
+                "qFmt": "$#,##0.00;-$#,##0.00",
+                "qDec": ".",
+                "qThou": ","
+              }
+            }
+          }
+        ],
+        "qMode": "S",
+        "qSuppressZero": false,
+        "qInterColumnSortOrder": [
+          0,
+          1
+        ],
+        "qInitialDataFetch": [
+          {
+            "qTop": 0,
+            "qLeft": 0,
+            "qWidth": 2,
+            "qHeight": 100
+          }
+        ]
+      },
+      "orientation": "horizontal",
+      "color": {
+        "auto": true
+      }
+    },
+    {
+      "qInfo": {
+        "qId": "sh-finance-6",
+        "qType": "table"
+      },
+      "visualization": "table",
+      "title": "Payment ledger",
+      "showTitles": true,
+      "qHyperCubeDef": {
+        "qDimensions": [
+          {
+            "qDef": {
+              "qFieldDefs": [
+                "TransactionID"
+              ],
+              "qFieldLabels": [
+                "TransactionID"
+              ],
+              "qSortCriterias": [
+                {
+                  "qSortByAscii": 1
+                }
+              ]
+            },
+            "qNullSuppression": false
+          },
+          {
+            "qDef": {
+              "qFieldDefs": [
+                "PaymentDate"
+              ],
+              "qFieldLabels": [
+                "PaymentDate"
+              ],
+              "qSortCriterias": [
+                {
+                  "qSortByAscii": 1
+                }
+              ]
+            },
+            "qNullSuppression": false
+          },
+          {
+            "qDef": {
+              "qFieldDefs": [
+                "Channel"
+              ],
+              "qFieldLabels": [
+                "Channel"
+              ],
+              "qSortCriterias": [
+                {
+                  "qSortByAscii": 1
+                }
+              ]
+            },
+            "qNullSuppression": false
+          },
+          {
+            "qDef": {
+              "qFieldDefs": [
+                "Decision"
+              ],
+              "qFieldLabels": [
+                "Decision"
+              ],
+              "qSortCriterias": [
+                {
+                  "qSortByAscii": 1
+                }
+              ]
+            },
+            "qNullSuppression": false
+          },
+          {
+            "qDef": {
+              "qFieldDefs": [
+                "Outcome"
+              ],
+              "qFieldLabels": [
+                "Outcome"
+              ],
+              "qSortCriterias": [
+                {
+                  "qSortByAscii": 1
+                }
+              ]
+            },
+            "qNullSuppression": false
+          }
+        ],
+        "qMeasures": [
+          {
+            "qDef": {
+              "qDef": "Sum(AmountCents)/100",
+              "qLabel": "Attempted payment value",
+              "qNumFormat": {
+                "qType": "M",
+                "qFmt": "$#,##0.00;-$#,##0.00",
+                "qDec": ".",
+                "qThou": ","
+              }
+            }
+          },
+          {
+            "qDef": {
+              "qDef": "Max(RiskScore)",
+              "qLabel": "Maximum risk score",
+              "qNumFormat": {
+                "qType": "I",
+                "qFmt": "#,##0",
+                "qDec": ".",
+                "qThou": ","
+              }
+            }
+          }
+        ],
+        "qMode": "S",
+        "qSuppressZero": false,
+        "qInterColumnSortOrder": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "qInitialDataFetch": [
+          {
+            "qTop": 0,
+            "qLeft": 0,
+            "qWidth": 7,
+            "qHeight": 100
+          }
+        ]
+      }
+    },
+    {
+      "qInfo": {
+        "qId": "sh-fraud-1",
+        "qType": "kpi"
+      },
+      "visualization": "kpi",
+      "title": "Alerts",
+      "showTitles": true,
+      "qHyperCubeDef": {
+        "qDimensions": [],
+        "qMeasures": [
+          {
+            "qDef": {
+              "qDef": "Count({<RiskScore={\">=$(vThreshold)\"}>} DISTINCT TransactionID)",
+              "qLabel": "Flagged transactions",
+              "qNumFormat": {
+                "qType": "I",
+                "qFmt": "#,##0",
+                "qDec": ".",
+                "qThou": ","
+              }
+            }
+          }
+        ],
+        "qMode": "S",
+        "qSuppressZero": false,
+        "qInterColumnSortOrder": [
+          0
+        ],
+        "qInitialDataFetch": [
+          {
+            "qTop": 0,
+            "qLeft": 0,
+            "qWidth": 1,
+            "qHeight": 100
+          }
+        ]
+      }
+    },
+    {
+      "qInfo": {
+        "qId": "sh-fraud-2",
+        "qType": "kpi"
+      },
+      "visualization": "kpi",
+      "title": "Precision",
+      "showTitles": true,
+      "qHyperCubeDef": {
+        "qDimensions": [],
+        "qMeasures": [
+          {
+            "qDef": {
+              "qDef": "Count({<Outcome={'Fraud'},RiskScore={\">=$(vThreshold)\"}>} DISTINCT TransactionID)/Count({<Outcome={'Fraud','Legitimate'},RiskScore={\">=$(vThreshold)\"}>} DISTINCT TransactionID)",
+              "qLabel": "Precision on known outcomes",
+              "qNumFormat": {
+                "qType": "R",
+                "qFmt": "0.0%",
+                "qDec": ".",
+                "qThou": ","
+              }
+            }
+          }
+        ],
+        "qMode": "S",
+        "qSuppressZero": false,
+        "qInterColumnSortOrder": [
+          0
+        ],
+        "qInitialDataFetch": [
+          {
+            "qTop": 0,
+            "qLeft": 0,
+            "qWidth": 1,
+            "qHeight": 100
+          }
+        ]
+      }
+    },
+    {
+      "qInfo": {
+        "qId": "sh-fraud-3",
+        "qType": "kpi"
+      },
+      "visualization": "kpi",
+      "title": "Recall",
+      "showTitles": true,
+      "qHyperCubeDef": {
+        "qDimensions": [],
+        "qMeasures": [
+          {
+            "qDef": {
+              "qDef": "Count({<Outcome={'Fraud'},RiskScore={\">=$(vThreshold)\"}>} DISTINCT TransactionID)/Count({<Outcome={'Fraud'}>} DISTINCT TransactionID)",
+              "qLabel": "Recall on known fraud",
+              "qNumFormat": {
+                "qType": "R",
+                "qFmt": "0.0%",
+                "qDec": ".",
+                "qThou": ","
+              }
+            }
+          }
+        ],
+        "qMode": "S",
+        "qSuppressZero": false,
+        "qInterColumnSortOrder": [
+          0
+        ],
+        "qInitialDataFetch": [
+          {
+            "qTop": 0,
+            "qLeft": 0,
+            "qWidth": 1,
+            "qHeight": 100
+          }
+        ]
+      }
+    },
+    {
+      "qInfo": {
+        "qId": "sh-fraud-4",
+        "qType": "kpi"
+      },
+      "visualization": "kpi",
+      "title": "Pending",
+      "showTitles": true,
+      "qHyperCubeDef": {
+        "qDimensions": [],
+        "qMeasures": [
+          {
+            "qDef": {
+              "qDef": "Count({<Outcome={'Pending'}>} DISTINCT TransactionID)",
+              "qLabel": "Pending outcomes",
+              "qNumFormat": {
+                "qType": "I",
+                "qFmt": "#,##0",
+                "qDec": ".",
+                "qThou": ","
+              }
+            }
+          }
+        ],
+        "qMode": "S",
+        "qSuppressZero": false,
+        "qInterColumnSortOrder": [
+          0
+        ],
+        "qInitialDataFetch": [
+          {
+            "qTop": 0,
+            "qLeft": 0,
+            "qWidth": 1,
+            "qHeight": 100
+          }
+        ]
+      }
+    },
+    {
+      "qInfo": {
+        "qId": "sh-fraud-5",
+        "qType": "barchart"
+      },
+      "visualization": "barchart",
+      "title": "Alerts by risk band",
+      "showTitles": true,
+      "qHyperCubeDef": {
+        "qDimensions": [
+          {
+            "qDef": {
+              "qFieldDefs": [
+                "RiskBand"
+              ],
+              "qFieldLabels": [
+                "RiskBand"
+              ],
+              "qSortCriterias": [
+                {
+                  "qSortByAscii": 1
+                }
+              ]
+            },
+            "qNullSuppression": false
+          }
+        ],
+        "qMeasures": [
+          {
+            "qDef": {
+              "qDef": "Count({<RiskScore={\">=$(vThreshold)\"}>} DISTINCT TransactionID)",
+              "qLabel": "Flagged transactions",
+              "qNumFormat": {
+                "qType": "I",
+                "qFmt": "#,##0",
+                "qDec": ".",
+                "qThou": ","
+              }
+            }
+          }
+        ],
+        "qMode": "S",
+        "qSuppressZero": false,
+        "qInterColumnSortOrder": [
+          0,
+          1
+        ],
+        "qInitialDataFetch": [
+          {
+            "qTop": 0,
+            "qLeft": 0,
+            "qWidth": 2,
+            "qHeight": 100
+          }
+        ]
+      },
+      "orientation": "horizontal",
+      "color": {
+        "auto": true
+      }
+    },
+    {
+      "qInfo": {
+        "qId": "sh-fraud-6",
+        "qType": "table"
+      },
+      "visualization": "table",
+      "title": "Alert evidence",
+      "showTitles": true,
+      "qHyperCubeDef": {
+        "qDimensions": [
+          {
+            "qDef": {
+              "qFieldDefs": [
+                "TransactionID"
+              ],
+              "qFieldLabels": [
+                "TransactionID"
+              ],
+              "qSortCriterias": [
+                {
+                  "qSortByAscii": 1
+                }
+              ]
+            },
+            "qNullSuppression": false
+          },
+          {
+            "qDef": {
+              "qFieldDefs": [
+                "AccountID"
+              ],
+              "qFieldLabels": [
+                "AccountID"
+              ],
+              "qSortCriterias": [
+                {
+                  "qSortByAscii": 1
+                }
+              ]
+            },
+            "qNullSuppression": false
+          },
+          {
+            "qDef": {
+              "qFieldDefs": [
+                "Reasons"
+              ],
+              "qFieldLabels": [
+                "Reasons"
+              ],
+              "qSortCriterias": [
+                {
+                  "qSortByAscii": 1
+                }
+              ]
+            },
+            "qNullSuppression": false
+          },
+          {
+            "qDef": {
+              "qFieldDefs": [
+                "Outcome"
+              ],
+              "qFieldLabels": [
+                "Outcome"
+              ],
+              "qSortCriterias": [
+                {
+                  "qSortByAscii": 1
+                }
+              ]
+            },
+            "qNullSuppression": false
+          }
+        ],
+        "qMeasures": [
+          {
+            "qDef": {
+              "qDef": "Max(RiskScore)",
+              "qLabel": "Maximum risk score",
+              "qNumFormat": {
+                "qType": "I",
+                "qFmt": "#,##0",
+                "qDec": ".",
+                "qThou": ","
+              }
+            }
+          },
+          {
+            "qDef": {
+              "qDef": "Sum(AmountCents)/100",
+              "qLabel": "Attempted payment value",
+              "qNumFormat": {
+                "qType": "M",
+                "qFmt": "$#,##0.00;-$#,##0.00",
+                "qDec": ".",
+                "qThou": ","
+              }
+            }
+          }
+        ],
+        "qMode": "S",
+        "qSuppressZero": false,
+        "qInterColumnSortOrder": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "qInitialDataFetch": [
+          {
+            "qTop": 0,
+            "qLeft": 0,
+            "qWidth": 6,
+            "qHeight": 100
+          }
+        ]
+      }
+    },
+    {
+      "qInfo": {
+        "qId": "sh-cases-1",
+        "qType": "kpi"
+      },
+      "visualization": "kpi",
+      "title": "Flagged known fraud",
+      "showTitles": true,
+      "qHyperCubeDef": {
+        "qDimensions": [],
+        "qMeasures": [
+          {
+            "qDef": {
+              "qDef": "Count({<Outcome={'Fraud'},RiskScore={\">=$(vThreshold)\"}>} DISTINCT TransactionID)",
+              "qLabel": "Flagged known fraud",
+              "qNumFormat": {
+                "qType": "I",
+                "qFmt": "#,##0",
+                "qDec": ".",
+                "qThou": ","
+              }
+            }
+          }
+        ],
+        "qMode": "S",
+        "qSuppressZero": false,
+        "qInterColumnSortOrder": [
+          0
+        ],
+        "qInitialDataFetch": [
+          {
+            "qTop": 0,
+            "qLeft": 0,
+            "qWidth": 1,
+            "qHeight": 100
+          }
+        ]
+      }
+    },
+    {
+      "qInfo": {
+        "qId": "sh-cases-2",
+        "qType": "kpi"
+      },
+      "visualization": "kpi",
+      "title": "Flagged legitimate",
+      "showTitles": true,
+      "qHyperCubeDef": {
+        "qDimensions": [],
+        "qMeasures": [
+          {
+            "qDef": {
+              "qDef": "Count({<Outcome={'Legitimate'},RiskScore={\">=$(vThreshold)\"}>} DISTINCT TransactionID)",
+              "qLabel": "Flagged legitimate",
+              "qNumFormat": {
+                "qType": "I",
+                "qFmt": "#,##0",
+                "qDec": ".",
+                "qThou": ","
+              }
+            }
+          }
+        ],
+        "qMode": "S",
+        "qSuppressZero": false,
+        "qInterColumnSortOrder": [
+          0
+        ],
+        "qInitialDataFetch": [
+          {
+            "qTop": 0,
+            "qLeft": 0,
+            "qWidth": 1,
+            "qHeight": 100
+          }
+        ]
+      }
+    },
+    {
+      "qInfo": {
+        "qId": "sh-cases-3",
+        "qType": "barchart"
+      },
+      "visualization": "barchart",
+      "title": "Alert workload by channel",
+      "showTitles": true,
+      "qHyperCubeDef": {
+        "qDimensions": [
+          {
+            "qDef": {
+              "qFieldDefs": [
+                "Channel"
+              ],
+              "qFieldLabels": [
+                "Channel"
+              ],
+              "qSortCriterias": [
+                {
+                  "qSortByAscii": 1
+                }
+              ]
+            },
+            "qNullSuppression": false
+          }
+        ],
+        "qMeasures": [
+          {
+            "qDef": {
+              "qDef": "Count({<RiskScore={\">=$(vThreshold)\"}>} DISTINCT TransactionID)",
+              "qLabel": "Flagged transactions",
+              "qNumFormat": {
+                "qType": "I",
+                "qFmt": "#,##0",
+                "qDec": ".",
+                "qThou": ","
+              }
+            }
+          }
+        ],
+        "qMode": "S",
+        "qSuppressZero": false,
+        "qInterColumnSortOrder": [
+          0,
+          1
+        ],
+        "qInitialDataFetch": [
+          {
+            "qTop": 0,
+            "qLeft": 0,
+            "qWidth": 2,
+            "qHeight": 100
+          }
+        ]
+      },
+      "orientation": "horizontal",
+      "color": {
+        "auto": true
+      }
+    },
+    {
+      "qInfo": {
+        "qId": "sh-cases-4",
+        "qType": "barchart"
+      },
+      "visualization": "barchart",
+      "title": "Alert workload by region",
+      "showTitles": true,
+      "qHyperCubeDef": {
+        "qDimensions": [
+          {
+            "qDef": {
+              "qFieldDefs": [
+                "Region"
+              ],
+              "qFieldLabels": [
+                "Region"
+              ],
+              "qSortCriterias": [
+                {
+                  "qSortByAscii": 1
+                }
+              ]
+            },
+            "qNullSuppression": false
+          }
+        ],
+        "qMeasures": [
+          {
+            "qDef": {
+              "qDef": "Count({<RiskScore={\">=$(vThreshold)\"}>} DISTINCT TransactionID)",
+              "qLabel": "Flagged transactions",
+              "qNumFormat": {
+                "qType": "I",
+                "qFmt": "#,##0",
+                "qDec": ".",
+                "qThou": ","
+              }
+            }
+          }
+        ],
+        "qMode": "S",
+        "qSuppressZero": false,
+        "qInterColumnSortOrder": [
+          0,
+          1
+        ],
+        "qInitialDataFetch": [
+          {
+            "qTop": 0,
+            "qLeft": 0,
+            "qWidth": 2,
+            "qHeight": 100
+          }
+        ]
+      },
+      "orientation": "horizontal",
+      "color": {
+        "auto": true
+      }
+    },
+    {
+      "qInfo": {
+        "qId": "sh-cases-5",
+        "qType": "barchart"
+      },
+      "visualization": "barchart",
+      "title": "Alert workload by merchant",
+      "showTitles": true,
+      "qHyperCubeDef": {
+        "qDimensions": [
+          {
+            "qDef": {
+              "qFieldDefs": [
+                "MerchantName"
+              ],
+              "qFieldLabels": [
+                "MerchantName"
+              ],
+              "qSortCriterias": [
+                {
+                  "qSortByAscii": 1
+                }
+              ]
+            },
+            "qNullSuppression": false
+          }
+        ],
+        "qMeasures": [
+          {
+            "qDef": {
+              "qDef": "Count({<RiskScore={\">=$(vThreshold)\"}>} DISTINCT TransactionID)",
+              "qLabel": "Flagged transactions",
+              "qNumFormat": {
+                "qType": "I",
+                "qFmt": "#,##0",
+                "qDec": ".",
+                "qThou": ","
+              }
+            }
+          }
+        ],
+        "qMode": "S",
+        "qSuppressZero": false,
+        "qInterColumnSortOrder": [
+          0,
+          1
+        ],
+        "qInitialDataFetch": [
+          {
+            "qTop": 0,
+            "qLeft": 0,
+            "qWidth": 2,
+            "qHeight": 100
+          }
+        ]
+      },
+      "orientation": "horizontal",
+      "color": {
+        "auto": true
+      }
+    },
+    {
+      "qInfo": {
+        "qId": "sh-cases-6",
+        "qType": "table"
+      },
+      "visualization": "table",
+      "title": "Case evidence - select RiskBand Review and High",
+      "showTitles": true,
+      "qHyperCubeDef": {
+        "qDimensions": [
+          {
+            "qDef": {
+              "qFieldDefs": [
+                "TransactionID"
+              ],
+              "qFieldLabels": [
+                "TransactionID"
+              ],
+              "qSortCriterias": [
+                {
+                  "qSortByAscii": 1
+                }
+              ]
+            },
+            "qNullSuppression": false
+          },
+          {
+            "qDef": {
+              "qFieldDefs": [
+                "AccountID"
+              ],
+              "qFieldLabels": [
+                "AccountID"
+              ],
+              "qSortCriterias": [
+                {
+                  "qSortByAscii": 1
+                }
+              ]
+            },
+            "qNullSuppression": false
+          },
+          {
+            "qDef": {
+              "qFieldDefs": [
+                "DeviceID"
+              ],
+              "qFieldLabels": [
+                "DeviceID"
+              ],
+              "qSortCriterias": [
+                {
+                  "qSortByAscii": 1
+                }
+              ]
+            },
+            "qNullSuppression": false
+          },
+          {
+            "qDef": {
+              "qFieldDefs": [
+                "Reasons"
+              ],
+              "qFieldLabels": [
+                "Reasons"
+              ],
+              "qSortCriterias": [
+                {
+                  "qSortByAscii": 1
+                }
+              ]
+            },
+            "qNullSuppression": false
+          },
+          {
+            "qDef": {
+              "qFieldDefs": [
+                "Outcome"
+              ],
+              "qFieldLabels": [
+                "Outcome"
+              ],
+              "qSortCriterias": [
+                {
+                  "qSortByAscii": 1
+                }
+              ]
+            },
+            "qNullSuppression": false
+          }
+        ],
+        "qMeasures": [
+          {
+            "qDef": {
+              "qDef": "Max(RiskScore)",
+              "qLabel": "Maximum risk score",
+              "qNumFormat": {
+                "qType": "I",
+                "qFmt": "#,##0",
+                "qDec": ".",
+                "qThou": ","
+              }
+            }
+          },
+          {
+            "qDef": {
+              "qDef": "Sum(AmountCents)/100",
+              "qLabel": "Attempted payment value",
+              "qNumFormat": {
+                "qType": "M",
+                "qFmt": "$#,##0.00;-$#,##0.00",
+                "qDec": ".",
+                "qThou": ","
+              }
+            }
+          }
+        ],
+        "qMode": "S",
+        "qSuppressZero": false,
+        "qInterColumnSortOrder": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "qInitialDataFetch": [
+          {
+            "qTop": 0,
+            "qLeft": 0,
+            "qWidth": 7,
+            "qHeight": 100
+          }
+        ]
+      }
+    },
+    {
+      "qInfo": {
+        "qId": "sh-policy-1",
+        "qType": "kpi"
+      },
+      "visualization": "kpi",
+      "title": "True positives",
+      "showTitles": true,
+      "qHyperCubeDef": {
+        "qDimensions": [],
+        "qMeasures": [
+          {
+            "qDef": {
+              "qDef": "Count({<Outcome={'Fraud'},RiskScore={\">=$(vThreshold)\"}>} DISTINCT TransactionID)",
+              "qLabel": "Flagged known fraud",
+              "qNumFormat": {
+                "qType": "I",
+                "qFmt": "#,##0",
+                "qDec": ".",
+                "qThou": ","
+              }
+            }
+          }
+        ],
+        "qMode": "S",
+        "qSuppressZero": false,
+        "qInterColumnSortOrder": [
+          0
+        ],
+        "qInitialDataFetch": [
+          {
+            "qTop": 0,
+            "qLeft": 0,
+            "qWidth": 1,
+            "qHeight": 100
+          }
+        ]
+      }
+    },
+    {
+      "qInfo": {
+        "qId": "sh-policy-2",
+        "qType": "kpi"
+      },
+      "visualization": "kpi",
+      "title": "False positives",
+      "showTitles": true,
+      "qHyperCubeDef": {
+        "qDimensions": [],
+        "qMeasures": [
+          {
+            "qDef": {
+              "qDef": "Count({<Outcome={'Legitimate'},RiskScore={\">=$(vThreshold)\"}>} DISTINCT TransactionID)",
+              "qLabel": "Flagged legitimate",
+              "qNumFormat": {
+                "qType": "I",
+                "qFmt": "#,##0",
+                "qDec": ".",
+                "qThou": ","
+              }
+            }
+          }
+        ],
+        "qMode": "S",
+        "qSuppressZero": false,
+        "qInterColumnSortOrder": [
+          0
+        ],
+        "qInitialDataFetch": [
+          {
+            "qTop": 0,
+            "qLeft": 0,
+            "qWidth": 1,
+            "qHeight": 100
+          }
+        ]
+      }
+    },
+    {
+      "qInfo": {
+        "qId": "sh-policy-3",
+        "qType": "kpi"
+      },
+      "visualization": "kpi",
+      "title": "False negatives",
+      "showTitles": true,
+      "qHyperCubeDef": {
+        "qDimensions": [],
+        "qMeasures": [
+          {
+            "qDef": {
+              "qDef": "Count({<Outcome={'Fraud'},RiskScore={\"<$(vThreshold)\"}>} DISTINCT TransactionID)",
+              "qLabel": "Missed known fraud",
+              "qNumFormat": {
+                "qType": "I",
+                "qFmt": "#,##0",
+                "qDec": ".",
+                "qThou": ","
+              }
+            }
+          }
+        ],
+        "qMode": "S",
+        "qSuppressZero": false,
+        "qInterColumnSortOrder": [
+          0
+        ],
+        "qInitialDataFetch": [
+          {
+            "qTop": 0,
+            "qLeft": 0,
+            "qWidth": 1,
+            "qHeight": 100
+          }
+        ]
+      }
+    },
+    {
+      "qInfo": {
+        "qId": "sh-policy-4",
+        "qType": "kpi"
+      },
+      "visualization": "kpi",
+      "title": "True negatives",
+      "showTitles": true,
+      "qHyperCubeDef": {
+        "qDimensions": [],
+        "qMeasures": [
+          {
+            "qDef": {
+              "qDef": "Count({<Outcome={'Legitimate'},RiskScore={\"<$(vThreshold)\"}>} DISTINCT TransactionID)",
+              "qLabel": "Unflagged legitimate",
+              "qNumFormat": {
+                "qType": "I",
+                "qFmt": "#,##0",
+                "qDec": ".",
+                "qThou": ","
+              }
+            }
+          }
+        ],
+        "qMode": "S",
+        "qSuppressZero": false,
+        "qInterColumnSortOrder": [
+          0
+        ],
+        "qInitialDataFetch": [
+          {
+            "qTop": 0,
+            "qLeft": 0,
+            "qWidth": 1,
+            "qHeight": 100
+          }
+        ]
+      }
+    },
+    {
+      "qInfo": {
+        "qId": "sh-policy-5",
+        "qType": "barchart"
+      },
+      "visualization": "barchart",
+      "title": "Score distribution",
+      "showTitles": true,
+      "qHyperCubeDef": {
+        "qDimensions": [
+          {
+            "qDef": {
+              "qFieldDefs": [
+                "RiskScore"
+              ],
+              "qFieldLabels": [
+                "RiskScore"
+              ],
+              "qSortCriterias": [
+                {
+                  "qSortByAscii": 1
+                }
+              ]
+            },
+            "qNullSuppression": false
+          }
+        ],
+        "qMeasures": [
+          {
+            "qDef": {
+              "qDef": "Count(DISTINCT TransactionID)",
+              "qLabel": "Payment attempts",
+              "qNumFormat": {
+                "qType": "I",
+                "qFmt": "#,##0",
+                "qDec": ".",
+                "qThou": ","
+              }
+            }
+          }
+        ],
+        "qMode": "S",
+        "qSuppressZero": false,
+        "qInterColumnSortOrder": [
+          0,
+          1
+        ],
+        "qInitialDataFetch": [
+          {
+            "qTop": 0,
+            "qLeft": 0,
+            "qWidth": 2,
+            "qHeight": 100
+          }
+        ]
+      },
+      "orientation": "horizontal",
+      "color": {
+        "auto": true
+      }
+    },
+    {
+      "qInfo": {
+        "qId": "sh-policy-6",
+        "qType": "table"
+      },
+      "visualization": "table",
+      "title": "Outcome trade-offs",
+      "showTitles": true,
+      "qHyperCubeDef": {
+        "qDimensions": [
+          {
+            "qDef": {
+              "qFieldDefs": [
+                "Outcome"
+              ],
+              "qFieldLabels": [
+                "Outcome"
+              ],
+              "qSortCriterias": [
+                {
+                  "qSortByAscii": 1
+                }
+              ]
+            },
+            "qNullSuppression": false
+          }
+        ],
+        "qMeasures": [
+          {
+            "qDef": {
+              "qDef": "Count({<RiskScore={\">=$(vThreshold)\"}>} DISTINCT TransactionID)",
+              "qLabel": "Flagged transactions",
+              "qNumFormat": {
+                "qType": "I",
+                "qFmt": "#,##0",
+                "qDec": ".",
+                "qThou": ","
+              }
+            }
+          },
+          {
+            "qDef": {
+              "qDef": "Count(DISTINCT TransactionID)",
+              "qLabel": "Payment attempts",
+              "qNumFormat": {
+                "qType": "I",
+                "qFmt": "#,##0",
+                "qDec": ".",
+                "qThou": ","
+              }
+            }
+          },
+          {
+            "qDef": {
+              "qDef": "Count({<Outcome={'Fraud'},RiskScore={\">=$(vThreshold)\"}>} DISTINCT TransactionID)/Count({<Outcome={'Fraud','Legitimate'},RiskScore={\">=$(vThreshold)\"}>} DISTINCT TransactionID)",
+              "qLabel": "Precision on known outcomes",
+              "qNumFormat": {
+                "qType": "R",
+                "qFmt": "0.0%",
+                "qDec": ".",
+                "qThou": ","
+              }
+            }
+          },
+          {
+            "qDef": {
+              "qDef": "Count({<Outcome={'Fraud'},RiskScore={\">=$(vThreshold)\"}>} DISTINCT TransactionID)/Count({<Outcome={'Fraud'}>} DISTINCT TransactionID)",
+              "qLabel": "Recall on known fraud",
+              "qNumFormat": {
+                "qType": "R",
+                "qFmt": "0.0%",
+                "qDec": ".",
+                "qThou": ","
+              }
+            }
+          }
+        ],
+        "qMode": "S",
+        "qSuppressZero": false,
+        "qInterColumnSortOrder": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "qInitialDataFetch": [
+          {
+            "qTop": 0,
+            "qLeft": 0,
+            "qWidth": 5,
+            "qHeight": 100
+          }
+        ]
+      }
+    },
+    {
+      "qInfo": {
+        "qId": "sh-devices-1",
+        "qType": "kpi"
+      },
+      "visualization": "kpi",
+      "title": "Devices",
+      "showTitles": true,
+      "qHyperCubeDef": {
+        "qDimensions": [],
+        "qMeasures": [
+          {
+            "qDef": {
+              "qDef": "Count(DISTINCT DeviceID)",
+              "qLabel": "Distinct devices",
+              "qNumFormat": {
+                "qType": "I",
+                "qFmt": "#,##0",
+                "qDec": ".",
+                "qThou": ","
+              }
+            }
+          }
+        ],
+        "qMode": "S",
+        "qSuppressZero": false,
+        "qInterColumnSortOrder": [
+          0
+        ],
+        "qInitialDataFetch": [
+          {
+            "qTop": 0,
+            "qLeft": 0,
+            "qWidth": 1,
+            "qHeight": 100
+          }
+        ]
+      }
+    },
+    {
+      "qInfo": {
+        "qId": "sh-devices-2",
+        "qType": "kpi"
+      },
+      "visualization": "kpi",
+      "title": "Accounts",
+      "showTitles": true,
+      "qHyperCubeDef": {
+        "qDimensions": [],
+        "qMeasures": [
+          {
+            "qDef": {
+              "qDef": "Count(DISTINCT AccountID)",
+              "qLabel": "Distinct accounts",
+              "qNumFormat": {
+                "qType": "I",
+                "qFmt": "#,##0",
+                "qDec": ".",
+                "qThou": ","
+              }
+            }
+          }
+        ],
+        "qMode": "S",
+        "qSuppressZero": false,
+        "qInterColumnSortOrder": [
+          0
+        ],
+        "qInitialDataFetch": [
+          {
+            "qTop": 0,
+            "qLeft": 0,
+            "qWidth": 1,
+            "qHeight": 100
+          }
+        ]
+      }
+    },
+    {
+      "qInfo": {
+        "qId": "sh-devices-3",
+        "qType": "barchart"
+      },
+      "visualization": "barchart",
+      "title": "Accounts by device",
+      "showTitles": true,
+      "qHyperCubeDef": {
+        "qDimensions": [
+          {
+            "qDef": {
+              "qFieldDefs": [
+                "DeviceID"
+              ],
+              "qFieldLabels": [
+                "DeviceID"
+              ],
+              "qSortCriterias": [
+                {
+                  "qSortByAscii": 1
+                }
+              ]
+            },
+            "qNullSuppression": false
+          }
+        ],
+        "qMeasures": [
+          {
+            "qDef": {
+              "qDef": "Count(DISTINCT AccountID)",
+              "qLabel": "Distinct accounts",
+              "qNumFormat": {
+                "qType": "I",
+                "qFmt": "#,##0",
+                "qDec": ".",
+                "qThou": ","
+              }
+            }
+          }
+        ],
+        "qMode": "S",
+        "qSuppressZero": false,
+        "qInterColumnSortOrder": [
+          0,
+          1
+        ],
+        "qInitialDataFetch": [
+          {
+            "qTop": 0,
+            "qLeft": 0,
+            "qWidth": 2,
+            "qHeight": 100
+          }
+        ]
+      },
+      "orientation": "horizontal",
+      "color": {
+        "auto": true
+      }
+    },
+    {
+      "qInfo": {
+        "qId": "sh-devices-4",
+        "qType": "barchart"
+      },
+      "visualization": "barchart",
+      "title": "Device alerts",
+      "showTitles": true,
+      "qHyperCubeDef": {
+        "qDimensions": [
+          {
+            "qDef": {
+              "qFieldDefs": [
+                "DeviceID"
+              ],
+              "qFieldLabels": [
+                "DeviceID"
+              ],
+              "qSortCriterias": [
+                {
+                  "qSortByAscii": 1
+                }
+              ]
+            },
+            "qNullSuppression": false
+          }
+        ],
+        "qMeasures": [
+          {
+            "qDef": {
+              "qDef": "Count({<RiskScore={\">=$(vThreshold)\"}>} DISTINCT TransactionID)",
+              "qLabel": "Flagged transactions",
+              "qNumFormat": {
+                "qType": "I",
+                "qFmt": "#,##0",
+                "qDec": ".",
+                "qThou": ","
+              }
+            }
+          }
+        ],
+        "qMode": "S",
+        "qSuppressZero": false,
+        "qInterColumnSortOrder": [
+          0,
+          1
+        ],
+        "qInitialDataFetch": [
+          {
+            "qTop": 0,
+            "qLeft": 0,
+            "qWidth": 2,
+            "qHeight": 100
+          }
+        ]
+      },
+      "orientation": "horizontal",
+      "color": {
+        "auto": true
+      }
+    },
+    {
+      "qInfo": {
+        "qId": "sh-devices-5",
+        "qType": "barchart"
+      },
+      "visualization": "barchart",
+      "title": "Shared-device signals by channel",
+      "showTitles": true,
+      "qHyperCubeDef": {
+        "qDimensions": [
+          {
+            "qDef": {
+              "qFieldDefs": [
+                "Channel"
+              ],
+              "qFieldLabels": [
+                "Channel"
+              ],
+              "qSortCriterias": [
+                {
+                  "qSortByAscii": 1
+                }
+              ]
+            },
+            "qNullSuppression": false
+          }
+        ],
+        "qMeasures": [
+          {
+            "qDef": {
+              "qDef": "Sum(SharedDevice)",
+              "qLabel": "Shared-device signals",
+              "qNumFormat": {
+                "qType": "I",
+                "qFmt": "#,##0",
+                "qDec": ".",
+                "qThou": ","
+              }
+            }
+          }
+        ],
+        "qMode": "S",
+        "qSuppressZero": false,
+        "qInterColumnSortOrder": [
+          0,
+          1
+        ],
+        "qInitialDataFetch": [
+          {
+            "qTop": 0,
+            "qLeft": 0,
+            "qWidth": 2,
+            "qHeight": 100
+          }
+        ]
+      },
+      "orientation": "horizontal",
+      "color": {
+        "auto": true
+      }
+    },
+    {
+      "qInfo": {
+        "qId": "sh-devices-6",
+        "qType": "table"
+      },
+      "visualization": "table",
+      "title": "Device relationships",
+      "showTitles": true,
+      "qHyperCubeDef": {
+        "qDimensions": [
+          {
+            "qDef": {
+              "qFieldDefs": [
+                "DeviceID"
+              ],
+              "qFieldLabels": [
+                "DeviceID"
+              ],
+              "qSortCriterias": [
+                {
+                  "qSortByAscii": 1
+                }
+              ]
+            },
+            "qNullSuppression": false
+          },
+          {
+            "qDef": {
+              "qFieldDefs": [
+                "AccountID"
+              ],
+              "qFieldLabels": [
+                "AccountID"
+              ],
+              "qSortCriterias": [
+                {
+                  "qSortByAscii": 1
+                }
+              ]
+            },
+            "qNullSuppression": false
+          },
+          {
+            "qDef": {
+              "qFieldDefs": [
+                "TransactionID"
+              ],
+              "qFieldLabels": [
+                "TransactionID"
+              ],
+              "qSortCriterias": [
+                {
+                  "qSortByAscii": 1
+                }
+              ]
+            },
+            "qNullSuppression": false
+          },
+          {
+            "qDef": {
+              "qFieldDefs": [
+                "Country"
+              ],
+              "qFieldLabels": [
+                "Country"
+              ],
+              "qSortCriterias": [
+                {
+                  "qSortByAscii": 1
+                }
+              ]
+            },
+            "qNullSuppression": false
+          }
+        ],
+        "qMeasures": [
+          {
+            "qDef": {
+              "qDef": "Max(RiskScore)",
+              "qLabel": "Maximum risk score",
+              "qNumFormat": {
+                "qType": "I",
+                "qFmt": "#,##0",
+                "qDec": ".",
+                "qThou": ","
+              }
+            }
+          },
+          {
+            "qDef": {
+              "qDef": "Sum(AmountCents)/100",
+              "qLabel": "Attempted payment value",
+              "qNumFormat": {
+                "qType": "M",
+                "qFmt": "$#,##0.00;-$#,##0.00",
+                "qDec": ".",
+                "qThou": ","
+              }
+            }
+          }
+        ],
+        "qMode": "S",
+        "qSuppressZero": false,
+        "qInterColumnSortOrder": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "qInitialDataFetch": [
+          {
+            "qTop": 0,
+            "qLeft": 0,
+            "qWidth": 6,
+            "qHeight": 100
+          }
+        ]
+      }
+    },
+    {
+      "qInfo": {
+        "qId": "sh-stream-1",
+        "qType": "kpi"
+      },
+      "visualization": "kpi",
+      "title": "Unique events",
+      "showTitles": true,
+      "qHyperCubeDef": {
+        "qDimensions": [],
+        "qMeasures": [
+          {
+            "qDef": {
+              "qDef": "Count(DISTINCT EventTransactionID)",
+              "qLabel": "Unique replay events",
+              "qNumFormat": {
+                "qType": "I",
+                "qFmt": "#,##0",
+                "qDec": ".",
+                "qThou": ","
+              }
+            }
+          }
+        ],
+        "qMode": "S",
+        "qSuppressZero": false,
+        "qInterColumnSortOrder": [
+          0
+        ],
+        "qInitialDataFetch": [
+          {
+            "qTop": 0,
+            "qLeft": 0,
+            "qWidth": 1,
+            "qHeight": 100
+          }
+        ]
+      }
+    },
+    {
+      "qInfo": {
+        "qId": "sh-stream-2",
+        "qType": "kpi"
+      },
+      "visualization": "kpi",
+      "title": "Flagged events",
+      "showTitles": true,
+      "qHyperCubeDef": {
+        "qDimensions": [],
+        "qMeasures": [
+          {
+            "qDef": {
+              "qDef": "Count({<EventRiskScore={\">=55\"}>} DISTINCT EventTransactionID)",
+              "qLabel": "Flagged replay events",
+              "qNumFormat": {
+                "qType": "I",
+                "qFmt": "#,##0",
+                "qDec": ".",
+                "qThou": ","
+              }
+            }
+          }
+        ],
+        "qMode": "S",
+        "qSuppressZero": false,
+        "qInterColumnSortOrder": [
+          0
+        ],
+        "qInitialDataFetch": [
+          {
+            "qTop": 0,
+            "qLeft": 0,
+            "qWidth": 1,
+            "qHeight": 100
+          }
+        ]
+      }
+    },
+    {
+      "qInfo": {
+        "qId": "sh-stream-3",
+        "qType": "barchart"
+      },
+      "visualization": "barchart",
+      "title": "Events by channel",
+      "showTitles": true,
+      "qHyperCubeDef": {
+        "qDimensions": [
+          {
+            "qDef": {
+              "qFieldDefs": [
+                "EventChannel"
+              ],
+              "qFieldLabels": [
+                "EventChannel"
+              ],
+              "qSortCriterias": [
+                {
+                  "qSortByAscii": 1
+                }
+              ]
+            },
+            "qNullSuppression": false
+          }
+        ],
+        "qMeasures": [
+          {
+            "qDef": {
+              "qDef": "Count(DISTINCT EventTransactionID)",
+              "qLabel": "Unique replay events",
+              "qNumFormat": {
+                "qType": "I",
+                "qFmt": "#,##0",
+                "qDec": ".",
+                "qThou": ","
+              }
+            }
+          }
+        ],
+        "qMode": "S",
+        "qSuppressZero": false,
+        "qInterColumnSortOrder": [
+          0,
+          1
+        ],
+        "qInitialDataFetch": [
+          {
+            "qTop": 0,
+            "qLeft": 0,
+            "qWidth": 2,
+            "qHeight": 100
+          }
+        ]
+      },
+      "orientation": "horizontal",
+      "color": {
+        "auto": true
+      }
+    },
+    {
+      "qInfo": {
+        "qId": "sh-stream-4",
+        "qType": "barchart"
+      },
+      "visualization": "barchart",
+      "title": "Events by device",
+      "showTitles": true,
+      "qHyperCubeDef": {
+        "qDimensions": [
+          {
+            "qDef": {
+              "qFieldDefs": [
+                "EventDeviceID"
+              ],
+              "qFieldLabels": [
+                "EventDeviceID"
+              ],
+              "qSortCriterias": [
+                {
+                  "qSortByAscii": 1
+                }
+              ]
+            },
+            "qNullSuppression": false
+          }
+        ],
+        "qMeasures": [
+          {
+            "qDef": {
+              "qDef": "Count(DISTINCT EventTransactionID)",
+              "qLabel": "Unique replay events",
+              "qNumFormat": {
+                "qType": "I",
+                "qFmt": "#,##0",
+                "qDec": ".",
+                "qThou": ","
+              }
+            }
+          }
+        ],
+        "qMode": "S",
+        "qSuppressZero": false,
+        "qInterColumnSortOrder": [
+          0,
+          1
+        ],
+        "qInitialDataFetch": [
+          {
+            "qTop": 0,
+            "qLeft": 0,
+            "qWidth": 2,
+            "qHeight": 100
+          }
+        ]
+      },
+      "orientation": "horizontal",
+      "color": {
+        "auto": true
+      }
+    },
+    {
+      "qInfo": {
+        "qId": "sh-stream-5",
+        "qType": "barchart"
+      },
+      "visualization": "barchart",
+      "title": "Events by score",
+      "showTitles": true,
+      "qHyperCubeDef": {
+        "qDimensions": [
+          {
+            "qDef": {
+              "qFieldDefs": [
+                "EventRiskScore"
+              ],
+              "qFieldLabels": [
+                "EventRiskScore"
+              ],
+              "qSortCriterias": [
+                {
+                  "qSortByAscii": 1
+                }
+              ]
+            },
+            "qNullSuppression": false
+          }
+        ],
+        "qMeasures": [
+          {
+            "qDef": {
+              "qDef": "Count(DISTINCT EventTransactionID)",
+              "qLabel": "Unique replay events",
+              "qNumFormat": {
+                "qType": "I",
+                "qFmt": "#,##0",
+                "qDec": ".",
+                "qThou": ","
+              }
+            }
+          }
+        ],
+        "qMode": "S",
+        "qSuppressZero": false,
+        "qInterColumnSortOrder": [
+          0,
+          1
+        ],
+        "qInitialDataFetch": [
+          {
+            "qTop": 0,
+            "qLeft": 0,
+            "qWidth": 2,
+            "qHeight": 100
+          }
+        ]
+      },
+      "orientation": "horizontal",
+      "color": {
+        "auto": true
+      }
+    },
+    {
+      "qInfo": {
+        "qId": "sh-stream-6",
+        "qType": "table"
+      },
+      "visualization": "table",
+      "title": "Arrival evidence",
+      "showTitles": true,
+      "qHyperCubeDef": {
+        "qDimensions": [
+          {
+            "qDef": {
+              "qFieldDefs": [
+                "EventTransactionID"
+              ],
+              "qFieldLabels": [
+                "EventTransactionID"
+              ],
+              "qSortCriterias": [
+                {
+                  "qSortByAscii": 1
+                }
+              ]
+            },
+            "qNullSuppression": false
+          },
+          {
+            "qDef": {
+              "qFieldDefs": [
+                "EventTimestampUTC"
+              ],
+              "qFieldLabels": [
+                "EventTimestampUTC"
+              ],
+              "qSortCriterias": [
+                {
+                  "qSortByAscii": 1
+                }
+              ]
+            },
+            "qNullSuppression": false
+          },
+          {
+            "qDef": {
+              "qFieldDefs": [
+                "EventReceivedUTC"
+              ],
+              "qFieldLabels": [
+                "EventReceivedUTC"
+              ],
+              "qSortCriterias": [
+                {
+                  "qSortByAscii": 1
+                }
+              ]
+            },
+            "qNullSuppression": false
+          },
+          {
+            "qDef": {
+              "qFieldDefs": [
+                "EventDeviceID"
+              ],
+              "qFieldLabels": [
+                "EventDeviceID"
+              ],
+              "qSortCriterias": [
+                {
+                  "qSortByAscii": 1
+                }
+              ]
+            },
+            "qNullSuppression": false
+          }
+        ],
+        "qMeasures": [
+          {
+            "qDef": {
+              "qDef": "Count(DISTINCT EventTransactionID)",
+              "qLabel": "Unique replay events",
+              "qNumFormat": {
+                "qType": "I",
+                "qFmt": "#,##0",
+                "qDec": ".",
+                "qThou": ","
+              }
+            }
+          }
+        ],
+        "qMode": "S",
+        "qSuppressZero": false,
+        "qInterColumnSortOrder": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "qInitialDataFetch": [
+          {
+            "qTop": 0,
+            "qLeft": 0,
+            "qWidth": 5,
+            "qHeight": 100
+          }
+        ]
+      }
+    },
+    {
+      "qInfo": {
+        "qId": "sh-trust-1",
+        "qType": "kpi"
+      },
+      "visualization": "kpi",
+      "title": "Accepted attempts",
+      "showTitles": true,
+      "qHyperCubeDef": {
+        "qDimensions": [],
+        "qMeasures": [
+          {
+            "qDef": {
+              "qDef": "Count(DISTINCT TransactionID)",
+              "qLabel": "Payment attempts",
+              "qNumFormat": {
+                "qType": "I",
+                "qFmt": "#,##0",
+                "qDec": ".",
+                "qThou": ","
+              }
+            }
+          }
+        ],
+        "qMode": "S",
+        "qSuppressZero": false,
+        "qInterColumnSortOrder": [
+          0
+        ],
+        "qInitialDataFetch": [
+          {
+            "qTop": 0,
+            "qLeft": 0,
+            "qWidth": 1,
+            "qHeight": 100
+          }
+        ]
+      }
+    },
+    {
+      "qInfo": {
+        "qId": "sh-trust-2",
+        "qType": "kpi"
+      },
+      "visualization": "kpi",
+      "title": "Pending outcomes",
+      "showTitles": true,
+      "qHyperCubeDef": {
+        "qDimensions": [],
+        "qMeasures": [
+          {
+            "qDef": {
+              "qDef": "Count({<Outcome={'Pending'}>} DISTINCT TransactionID)",
+              "qLabel": "Pending outcomes",
+              "qNumFormat": {
+                "qType": "I",
+                "qFmt": "#,##0",
+                "qDec": ".",
+                "qThou": ","
+              }
+            }
+          }
+        ],
+        "qMode": "S",
+        "qSuppressZero": false,
+        "qInterColumnSortOrder": [
+          0
+        ],
+        "qInitialDataFetch": [
+          {
+            "qTop": 0,
+            "qLeft": 0,
+            "qWidth": 1,
+            "qHeight": 100
+          }
+        ]
+      }
+    },
+    {
+      "qInfo": {
+        "qId": "sh-trust-3",
+        "qType": "barchart"
+      },
+      "visualization": "barchart",
+      "title": "Known vs pending",
+      "showTitles": true,
+      "qHyperCubeDef": {
+        "qDimensions": [
+          {
+            "qDef": {
+              "qFieldDefs": [
+                "Outcome"
+              ],
+              "qFieldLabels": [
+                "Outcome"
+              ],
+              "qSortCriterias": [
+                {
+                  "qSortByAscii": 1
+                }
+              ]
+            },
+            "qNullSuppression": false
+          }
+        ],
+        "qMeasures": [
+          {
+            "qDef": {
+              "qDef": "Count(DISTINCT TransactionID)",
+              "qLabel": "Payment attempts",
+              "qNumFormat": {
+                "qType": "I",
+                "qFmt": "#,##0",
+                "qDec": ".",
+                "qThou": ","
+              }
+            }
+          }
+        ],
+        "qMode": "S",
+        "qSuppressZero": false,
+        "qInterColumnSortOrder": [
+          0,
+          1
+        ],
+        "qInitialDataFetch": [
+          {
+            "qTop": 0,
+            "qLeft": 0,
+            "qWidth": 2,
+            "qHeight": 100
+          }
+        ]
+      },
+      "orientation": "horizontal",
+      "color": {
+        "auto": true
+      }
+    },
+    {
+      "qInfo": {
+        "qId": "sh-trust-4",
+        "qType": "barchart"
+      },
+      "visualization": "barchart",
+      "title": "Rules: cross-border by month",
+      "showTitles": true,
+      "qHyperCubeDef": {
+        "qDimensions": [
+          {
+            "qDef": {
+              "qFieldDefs": [
+                "Month"
+              ],
+              "qFieldLabels": [
+                "Month"
+              ],
+              "qSortCriterias": [
+                {
+                  "qSortByAscii": 1
+                }
+              ]
+            },
+            "qNullSuppression": false
+          }
+        ],
+        "qMeasures": [
+          {
+            "qDef": {
+              "qDef": "Sum(CrossBorder)",
+              "qLabel": "Cross-border signals",
+              "qNumFormat": {
+                "qType": "I",
+                "qFmt": "#,##0",
+                "qDec": ".",
+                "qThou": ","
+              }
+            }
+          }
+        ],
+        "qMode": "S",
+        "qSuppressZero": false,
+        "qInterColumnSortOrder": [
+          0,
+          1
+        ],
+        "qInitialDataFetch": [
+          {
+            "qTop": 0,
+            "qLeft": 0,
+            "qWidth": 2,
+            "qHeight": 100
+          }
+        ]
+      },
+      "orientation": "horizontal",
+      "color": {
+        "auto": true
+      }
+    },
+    {
+      "qInfo": {
+        "qId": "sh-trust-5",
+        "qType": "barchart"
+      },
+      "visualization": "barchart",
+      "title": "Rules: velocity by month",
+      "showTitles": true,
+      "qHyperCubeDef": {
+        "qDimensions": [
+          {
+            "qDef": {
+              "qFieldDefs": [
+                "Month"
+              ],
+              "qFieldLabels": [
+                "Month"
+              ],
+              "qSortCriterias": [
+                {
+                  "qSortByAscii": 1
+                }
+              ]
+            },
+            "qNullSuppression": false
+          }
+        ],
+        "qMeasures": [
+          {
+            "qDef": {
+              "qDef": "Sum(Velocity)",
+              "qLabel": "Velocity signals",
+              "qNumFormat": {
+                "qType": "I",
+                "qFmt": "#,##0",
+                "qDec": ".",
+                "qThou": ","
+              }
+            }
+          }
+        ],
+        "qMode": "S",
+        "qSuppressZero": false,
+        "qInterColumnSortOrder": [
+          0,
+          1
+        ],
+        "qInitialDataFetch": [
+          {
+            "qTop": 0,
+            "qLeft": 0,
+            "qWidth": 2,
+            "qHeight": 100
+          }
+        ]
+      },
+      "orientation": "horizontal",
+      "color": {
+        "auto": true
+      }
+    },
+    {
+      "qInfo": {
+        "qId": "sh-trust-6",
+        "qType": "table"
+      },
+      "visualization": "table",
+      "title": "Validation audit",
+      "showTitles": true,
+      "qHyperCubeDef": {
+        "qDimensions": [
+          {
+            "qDef": {
+              "qFieldDefs": [
+                "AuditMetric"
+              ],
+              "qFieldLabels": [
+                "AuditMetric"
+              ],
+              "qSortCriterias": [
+                {
+                  "qSortByAscii": 1
+                }
+              ]
+            },
+            "qNullSuppression": false
+          }
+        ],
+        "qMeasures": [
+          {
+            "qDef": {
+              "qDef": "Sum(AuditValue)",
+              "qLabel": "Audit value",
+              "qNumFormat": {
+                "qType": "I",
+                "qFmt": "#,##0",
+                "qDec": ".",
+                "qThou": ","
+              }
+            }
+          }
+        ],
+        "qMode": "S",
+        "qSuppressZero": false,
+        "qInterColumnSortOrder": [
+          0,
+          1
+        ],
+        "qInitialDataFetch": [
+          {
+            "qTop": 0,
+            "qLeft": 0,
+            "qWidth": 2,
+            "qHeight": 100
+          }
+        ]
+      }
+    },
+    {
+      "qInfo": {
+        "qId": "sh-merchant-1",
+        "qType": "kpi"
+      },
+      "visualization": "kpi",
+      "title": "Approved volume",
+      "showTitles": true,
+      "qHyperCubeDef": {
+        "qDimensions": [],
+        "qMeasures": [
+          {
+            "qDef": {
+              "qDef": "Sum({<Decision={'Approved'}>} AmountCents)/100",
+              "qLabel": "Approved payment volume",
+              "qNumFormat": {
+                "qType": "M",
+                "qFmt": "$#,##0.00;-$#,##0.00",
+                "qDec": ".",
+                "qThou": ","
+              }
+            }
+          }
+        ],
+        "qMode": "S",
+        "qSuppressZero": false,
+        "qInterColumnSortOrder": [
+          0
+        ],
+        "qInitialDataFetch": [
+          {
+            "qTop": 0,
+            "qLeft": 0,
+            "qWidth": 1,
+            "qHeight": 100
+          }
+        ]
+      }
+    },
+    {
+      "qInfo": {
+        "qId": "sh-merchant-2",
+        "qType": "kpi"
+      },
+      "visualization": "kpi",
+      "title": "Recovered funds",
+      "showTitles": true,
+      "qHyperCubeDef": {
+        "qDimensions": [],
+        "qMeasures": [
+          {
+            "qDef": {
+              "qDef": "Sum(RecoveredCents)/100",
+              "qLabel": "Recovered funds",
+              "qNumFormat": {
+                "qType": "M",
+                "qFmt": "$#,##0.00;-$#,##0.00",
+                "qDec": ".",
+                "qThou": ","
+              }
+            }
+          }
+        ],
+        "qMode": "S",
+        "qSuppressZero": false,
+        "qInterColumnSortOrder": [
+          0
+        ],
+        "qInitialDataFetch": [
+          {
+            "qTop": 0,
+            "qLeft": 0,
+            "qWidth": 1,
+            "qHeight": 100
+          }
+        ]
+      }
+    },
+    {
+      "qInfo": {
+        "qId": "sh-merchant-3",
+        "qType": "barchart"
+      },
+      "visualization": "barchart",
+      "title": "Volume by sector",
+      "showTitles": true,
+      "qHyperCubeDef": {
+        "qDimensions": [
+          {
+            "qDef": {
+              "qFieldDefs": [
+                "Sector"
+              ],
+              "qFieldLabels": [
+                "Sector"
+              ],
+              "qSortCriterias": [
+                {
+                  "qSortByAscii": 1
+                }
+              ]
+            },
+            "qNullSuppression": false
+          }
+        ],
+        "qMeasures": [
+          {
+            "qDef": {
+              "qDef": "Sum({<Decision={'Approved'}>} AmountCents)/100",
+              "qLabel": "Approved payment volume",
+              "qNumFormat": {
+                "qType": "M",
+                "qFmt": "$#,##0.00;-$#,##0.00",
+                "qDec": ".",
+                "qThou": ","
+              }
+            }
+          }
+        ],
+        "qMode": "S",
+        "qSuppressZero": false,
+        "qInterColumnSortOrder": [
+          0,
+          1
+        ],
+        "qInitialDataFetch": [
+          {
+            "qTop": 0,
+            "qLeft": 0,
+            "qWidth": 2,
+            "qHeight": 100
+          }
+        ]
+      },
+      "orientation": "horizontal",
+      "color": {
+        "auto": true
+      }
+    },
+    {
+      "qInfo": {
+        "qId": "sh-merchant-4",
+        "qType": "barchart"
+      },
+      "visualization": "barchart",
+      "title": "Net loss by sector",
+      "showTitles": true,
+      "qHyperCubeDef": {
+        "qDimensions": [
+          {
+            "qDef": {
+              "qFieldDefs": [
+                "Sector"
+              ],
+              "qFieldLabels": [
+                "Sector"
+              ],
+              "qSortCriterias": [
+                {
+                  "qSortByAscii": 1
+                }
+              ]
+            },
+            "qNullSuppression": false
+          }
+        ],
+        "qMeasures": [
+          {
+            "qDef": {
+              "qDef": "Sum(NetLossCents)/100",
+              "qLabel": "Confirmed net loss",
+              "qNumFormat": {
+                "qType": "M",
+                "qFmt": "$#,##0.00;-$#,##0.00",
+                "qDec": ".",
+                "qThou": ","
+              }
+            }
+          }
+        ],
+        "qMode": "S",
+        "qSuppressZero": false,
+        "qInterColumnSortOrder": [
+          0,
+          1
+        ],
+        "qInitialDataFetch": [
+          {
+            "qTop": 0,
+            "qLeft": 0,
+            "qWidth": 2,
+            "qHeight": 100
+          }
+        ]
+      },
+      "orientation": "horizontal",
+      "color": {
+        "auto": true
+      }
+    },
+    {
+      "qInfo": {
+        "qId": "sh-merchant-5",
+        "qType": "barchart"
+      },
+      "visualization": "barchart",
+      "title": "Alerts by sector",
+      "showTitles": true,
+      "qHyperCubeDef": {
+        "qDimensions": [
+          {
+            "qDef": {
+              "qFieldDefs": [
+                "Sector"
+              ],
+              "qFieldLabels": [
+                "Sector"
+              ],
+              "qSortCriterias": [
+                {
+                  "qSortByAscii": 1
+                }
+              ]
+            },
+            "qNullSuppression": false
+          }
+        ],
+        "qMeasures": [
+          {
+            "qDef": {
+              "qDef": "Count({<RiskScore={\">=$(vThreshold)\"}>} DISTINCT TransactionID)",
+              "qLabel": "Flagged transactions",
+              "qNumFormat": {
+                "qType": "I",
+                "qFmt": "#,##0",
+                "qDec": ".",
+                "qThou": ","
+              }
+            }
+          }
+        ],
+        "qMode": "S",
+        "qSuppressZero": false,
+        "qInterColumnSortOrder": [
+          0,
+          1
+        ],
+        "qInitialDataFetch": [
+          {
+            "qTop": 0,
+            "qLeft": 0,
+            "qWidth": 2,
+            "qHeight": 100
+          }
+        ]
+      },
+      "orientation": "horizontal",
+      "color": {
+        "auto": true
+      }
+    },
+    {
+      "qInfo": {
+        "qId": "sh-merchant-6",
+        "qType": "table"
+      },
+      "visualization": "table",
+      "title": "Merchant scorecard",
+      "showTitles": true,
+      "qHyperCubeDef": {
+        "qDimensions": [
+          {
+            "qDef": {
+              "qFieldDefs": [
+                "MerchantName"
+              ],
+              "qFieldLabels": [
+                "MerchantName"
+              ],
+              "qSortCriterias": [
+                {
+                  "qSortByAscii": 1
+                }
+              ]
+            },
+            "qNullSuppression": false
+          },
+          {
+            "qDef": {
+              "qFieldDefs": [
+                "Sector"
+              ],
+              "qFieldLabels": [
+                "Sector"
+              ],
+              "qSortCriterias": [
+                {
+                  "qSortByAscii": 1
+                }
+              ]
+            },
+            "qNullSuppression": false
+          }
+        ],
+        "qMeasures": [
+          {
+            "qDef": {
+              "qDef": "Sum({<Decision={'Approved'}>} AmountCents)/100",
+              "qLabel": "Approved payment volume",
+              "qNumFormat": {
+                "qType": "M",
+                "qFmt": "$#,##0.00;-$#,##0.00",
+                "qDec": ".",
+                "qThou": ","
+              }
+            }
+          },
+          {
+            "qDef": {
+              "qDef": "Sum(NetLossCents)/100",
+              "qLabel": "Confirmed net loss",
+              "qNumFormat": {
+                "qType": "M",
+                "qFmt": "$#,##0.00;-$#,##0.00",
+                "qDec": ".",
+                "qThou": ","
+              }
+            }
+          },
+          {
+            "qDef": {
+              "qDef": "Count({<RiskScore={\">=$(vThreshold)\"}>} DISTINCT TransactionID)",
+              "qLabel": "Flagged transactions",
+              "qNumFormat": {
+                "qType": "I",
+                "qFmt": "#,##0",
+                "qDec": ".",
+                "qThou": ","
+              }
+            }
+          }
+        ],
+        "qMode": "S",
+        "qSuppressZero": false,
+        "qInterColumnSortOrder": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "qInitialDataFetch": [
+          {
+            "qTop": 0,
+            "qLeft": 0,
+            "qWidth": 5,
+            "qHeight": 100
+          }
+        ]
+      }
+    }
+  ]
+}

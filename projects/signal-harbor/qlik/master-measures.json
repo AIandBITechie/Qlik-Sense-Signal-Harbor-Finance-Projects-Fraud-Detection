@@ -1,0 +1,578 @@
+[
+  {
+    "qInfo": {
+      "qId": "sh-measure-attempts",
+      "qType": "measure"
+    },
+    "qMeasure": {
+      "qLabel": "Payment attempts",
+      "qDef": "Count(DISTINCT TransactionID)",
+      "qGrouping": "N",
+      "qNumFormat": {
+        "qType": "I",
+        "qFmt": "#,##0",
+        "qDec": ".",
+        "qThou": ","
+      }
+    },
+    "qMetaDef": {
+      "title": "Payment attempts",
+      "description": "Signal Harbor metric contract; USD where applicable",
+      "tags": [
+        "Signal Harbor"
+      ]
+    }
+  },
+  {
+    "qInfo": {
+      "qId": "sh-measure-approved",
+      "qType": "measure"
+    },
+    "qMeasure": {
+      "qLabel": "Approved payment volume",
+      "qDef": "Sum({<Decision={'Approved'}>} AmountCents)/100",
+      "qGrouping": "N",
+      "qNumFormat": {
+        "qType": "M",
+        "qFmt": "$#,##0.00;-$#,##0.00",
+        "qDec": ".",
+        "qThou": ","
+      }
+    },
+    "qMetaDef": {
+      "title": "Approved payment volume",
+      "description": "Signal Harbor metric contract; USD where applicable",
+      "tags": [
+        "Signal Harbor"
+      ]
+    }
+  },
+  {
+    "qInfo": {
+      "qId": "sh-measure-netloss",
+      "qType": "measure"
+    },
+    "qMeasure": {
+      "qLabel": "Confirmed net loss",
+      "qDef": "Sum(NetLossCents)/100",
+      "qGrouping": "N",
+      "qNumFormat": {
+        "qType": "M",
+        "qFmt": "$#,##0.00;-$#,##0.00",
+        "qDec": ".",
+        "qThou": ","
+      }
+    },
+    "qMetaDef": {
+      "title": "Confirmed net loss",
+      "description": "Signal Harbor metric contract; USD where applicable",
+      "tags": [
+        "Signal Harbor"
+      ]
+    }
+  },
+  {
+    "qInfo": {
+      "qId": "sh-measure-grossloss",
+      "qType": "measure"
+    },
+    "qMeasure": {
+      "qLabel": "Confirmed gross loss",
+      "qDef": "Sum(GrossLossCents)/100",
+      "qGrouping": "N",
+      "qNumFormat": {
+        "qType": "M",
+        "qFmt": "$#,##0.00;-$#,##0.00",
+        "qDec": ".",
+        "qThou": ","
+      }
+    },
+    "qMetaDef": {
+      "title": "Confirmed gross loss",
+      "description": "Signal Harbor metric contract; USD where applicable",
+      "tags": [
+        "Signal Harbor"
+      ]
+    }
+  },
+  {
+    "qInfo": {
+      "qId": "sh-measure-recoveries",
+      "qType": "measure"
+    },
+    "qMeasure": {
+      "qLabel": "Recovered funds",
+      "qDef": "Sum(RecoveredCents)/100",
+      "qGrouping": "N",
+      "qNumFormat": {
+        "qType": "M",
+        "qFmt": "$#,##0.00;-$#,##0.00",
+        "qDec": ".",
+        "qThou": ","
+      }
+    },
+    "qMetaDef": {
+      "title": "Recovered funds",
+      "description": "Signal Harbor metric contract; USD where applicable",
+      "tags": [
+        "Signal Harbor"
+      ]
+    }
+  },
+  {
+    "qInfo": {
+      "qId": "sh-measure-alerts",
+      "qType": "measure"
+    },
+    "qMeasure": {
+      "qLabel": "Flagged transactions",
+      "qDef": "Count({<RiskScore={\">=$(vThreshold)\"}>} DISTINCT TransactionID)",
+      "qGrouping": "N",
+      "qNumFormat": {
+        "qType": "I",
+        "qFmt": "#,##0",
+        "qDec": ".",
+        "qThou": ","
+      }
+    },
+    "qMetaDef": {
+      "title": "Flagged transactions",
+      "description": "Signal Harbor metric contract; USD where applicable",
+      "tags": [
+        "Signal Harbor"
+      ]
+    }
+  },
+  {
+    "qInfo": {
+      "qId": "sh-measure-tp",
+      "qType": "measure"
+    },
+    "qMeasure": {
+      "qLabel": "Flagged known fraud",
+      "qDef": "Count({<Outcome={'Fraud'},RiskScore={\">=$(vThreshold)\"}>} DISTINCT TransactionID)",
+      "qGrouping": "N",
+      "qNumFormat": {
+        "qType": "I",
+        "qFmt": "#,##0",
+        "qDec": ".",
+        "qThou": ","
+      }
+    },
+    "qMetaDef": {
+      "title": "Flagged known fraud",
+      "description": "Signal Harbor metric contract; USD where applicable",
+      "tags": [
+        "Signal Harbor"
+      ]
+    }
+  },
+  {
+    "qInfo": {
+      "qId": "sh-measure-fp",
+      "qType": "measure"
+    },
+    "qMeasure": {
+      "qLabel": "Flagged legitimate",
+      "qDef": "Count({<Outcome={'Legitimate'},RiskScore={\">=$(vThreshold)\"}>} DISTINCT TransactionID)",
+      "qGrouping": "N",
+      "qNumFormat": {
+        "qType": "I",
+        "qFmt": "#,##0",
+        "qDec": ".",
+        "qThou": ","
+      }
+    },
+    "qMetaDef": {
+      "title": "Flagged legitimate",
+      "description": "Signal Harbor metric contract; USD where applicable",
+      "tags": [
+        "Signal Harbor"
+      ]
+    }
+  },
+  {
+    "qInfo": {
+      "qId": "sh-measure-fn",
+      "qType": "measure"
+    },
+    "qMeasure": {
+      "qLabel": "Missed known fraud",
+      "qDef": "Count({<Outcome={'Fraud'},RiskScore={\"<$(vThreshold)\"}>} DISTINCT TransactionID)",
+      "qGrouping": "N",
+      "qNumFormat": {
+        "qType": "I",
+        "qFmt": "#,##0",
+        "qDec": ".",
+        "qThou": ","
+      }
+    },
+    "qMetaDef": {
+      "title": "Missed known fraud",
+      "description": "Signal Harbor metric contract; USD where applicable",
+      "tags": [
+        "Signal Harbor"
+      ]
+    }
+  },
+  {
+    "qInfo": {
+      "qId": "sh-measure-tn",
+      "qType": "measure"
+    },
+    "qMeasure": {
+      "qLabel": "Unflagged legitimate",
+      "qDef": "Count({<Outcome={'Legitimate'},RiskScore={\"<$(vThreshold)\"}>} DISTINCT TransactionID)",
+      "qGrouping": "N",
+      "qNumFormat": {
+        "qType": "I",
+        "qFmt": "#,##0",
+        "qDec": ".",
+        "qThou": ","
+      }
+    },
+    "qMetaDef": {
+      "title": "Unflagged legitimate",
+      "description": "Signal Harbor metric contract; USD where applicable",
+      "tags": [
+        "Signal Harbor"
+      ]
+    }
+  },
+  {
+    "qInfo": {
+      "qId": "sh-measure-pending",
+      "qType": "measure"
+    },
+    "qMeasure": {
+      "qLabel": "Pending outcomes",
+      "qDef": "Count({<Outcome={'Pending'}>} DISTINCT TransactionID)",
+      "qGrouping": "N",
+      "qNumFormat": {
+        "qType": "I",
+        "qFmt": "#,##0",
+        "qDec": ".",
+        "qThou": ","
+      }
+    },
+    "qMetaDef": {
+      "title": "Pending outcomes",
+      "description": "Signal Harbor metric contract; USD where applicable",
+      "tags": [
+        "Signal Harbor"
+      ]
+    }
+  },
+  {
+    "qInfo": {
+      "qId": "sh-measure-precision",
+      "qType": "measure"
+    },
+    "qMeasure": {
+      "qLabel": "Precision on known outcomes",
+      "qDef": "Count({<Outcome={'Fraud'},RiskScore={\">=$(vThreshold)\"}>} DISTINCT TransactionID)/Count({<Outcome={'Fraud','Legitimate'},RiskScore={\">=$(vThreshold)\"}>} DISTINCT TransactionID)",
+      "qGrouping": "N",
+      "qNumFormat": {
+        "qType": "R",
+        "qFmt": "0.0%",
+        "qDec": ".",
+        "qThou": ","
+      }
+    },
+    "qMetaDef": {
+      "title": "Precision on known outcomes",
+      "description": "Signal Harbor metric contract; USD where applicable",
+      "tags": [
+        "Signal Harbor"
+      ]
+    }
+  },
+  {
+    "qInfo": {
+      "qId": "sh-measure-recall",
+      "qType": "measure"
+    },
+    "qMeasure": {
+      "qLabel": "Recall on known fraud",
+      "qDef": "Count({<Outcome={'Fraud'},RiskScore={\">=$(vThreshold)\"}>} DISTINCT TransactionID)/Count({<Outcome={'Fraud'}>} DISTINCT TransactionID)",
+      "qGrouping": "N",
+      "qNumFormat": {
+        "qType": "R",
+        "qFmt": "0.0%",
+        "qDec": ".",
+        "qThou": ","
+      }
+    },
+    "qMetaDef": {
+      "title": "Recall on known fraud",
+      "description": "Signal Harbor metric contract; USD where applicable",
+      "tags": [
+        "Signal Harbor"
+      ]
+    }
+  },
+  {
+    "qInfo": {
+      "qId": "sh-measure-risk",
+      "qType": "measure"
+    },
+    "qMeasure": {
+      "qLabel": "Maximum risk score",
+      "qDef": "Max(RiskScore)",
+      "qGrouping": "N",
+      "qNumFormat": {
+        "qType": "I",
+        "qFmt": "#,##0",
+        "qDec": ".",
+        "qThou": ","
+      }
+    },
+    "qMetaDef": {
+      "title": "Maximum risk score",
+      "description": "Signal Harbor metric contract; USD where applicable",
+      "tags": [
+        "Signal Harbor"
+      ]
+    }
+  },
+  {
+    "qInfo": {
+      "qId": "sh-measure-amount",
+      "qType": "measure"
+    },
+    "qMeasure": {
+      "qLabel": "Attempted payment value",
+      "qDef": "Sum(AmountCents)/100",
+      "qGrouping": "N",
+      "qNumFormat": {
+        "qType": "M",
+        "qFmt": "$#,##0.00;-$#,##0.00",
+        "qDec": ".",
+        "qThou": ","
+      }
+    },
+    "qMetaDef": {
+      "title": "Attempted payment value",
+      "description": "Signal Harbor metric contract; USD where applicable",
+      "tags": [
+        "Signal Harbor"
+      ]
+    }
+  },
+  {
+    "qInfo": {
+      "qId": "sh-measure-devices",
+      "qType": "measure"
+    },
+    "qMeasure": {
+      "qLabel": "Distinct devices",
+      "qDef": "Count(DISTINCT DeviceID)",
+      "qGrouping": "N",
+      "qNumFormat": {
+        "qType": "I",
+        "qFmt": "#,##0",
+        "qDec": ".",
+        "qThou": ","
+      }
+    },
+    "qMetaDef": {
+      "title": "Distinct devices",
+      "description": "Signal Harbor metric contract; USD where applicable",
+      "tags": [
+        "Signal Harbor"
+      ]
+    }
+  },
+  {
+    "qInfo": {
+      "qId": "sh-measure-accounts",
+      "qType": "measure"
+    },
+    "qMeasure": {
+      "qLabel": "Distinct accounts",
+      "qDef": "Count(DISTINCT AccountID)",
+      "qGrouping": "N",
+      "qNumFormat": {
+        "qType": "I",
+        "qFmt": "#,##0",
+        "qDec": ".",
+        "qThou": ","
+      }
+    },
+    "qMetaDef": {
+      "title": "Distinct accounts",
+      "description": "Signal Harbor metric contract; USD where applicable",
+      "tags": [
+        "Signal Harbor"
+      ]
+    }
+  },
+  {
+    "qInfo": {
+      "qId": "sh-measure-newdevice",
+      "qType": "measure"
+    },
+    "qMeasure": {
+      "qLabel": "New-device signals",
+      "qDef": "Sum(NewDevice)",
+      "qGrouping": "N",
+      "qNumFormat": {
+        "qType": "I",
+        "qFmt": "#,##0",
+        "qDec": ".",
+        "qThou": ","
+      }
+    },
+    "qMetaDef": {
+      "title": "New-device signals",
+      "description": "Signal Harbor metric contract; USD where applicable",
+      "tags": [
+        "Signal Harbor"
+      ]
+    }
+  },
+  {
+    "qInfo": {
+      "qId": "sh-measure-velocity",
+      "qType": "measure"
+    },
+    "qMeasure": {
+      "qLabel": "Velocity signals",
+      "qDef": "Sum(Velocity)",
+      "qGrouping": "N",
+      "qNumFormat": {
+        "qType": "I",
+        "qFmt": "#,##0",
+        "qDec": ".",
+        "qThou": ","
+      }
+    },
+    "qMetaDef": {
+      "title": "Velocity signals",
+      "description": "Signal Harbor metric contract; USD where applicable",
+      "tags": [
+        "Signal Harbor"
+      ]
+    }
+  },
+  {
+    "qInfo": {
+      "qId": "sh-measure-shared",
+      "qType": "measure"
+    },
+    "qMeasure": {
+      "qLabel": "Shared-device signals",
+      "qDef": "Sum(SharedDevice)",
+      "qGrouping": "N",
+      "qNumFormat": {
+        "qType": "I",
+        "qFmt": "#,##0",
+        "qDec": ".",
+        "qThou": ","
+      }
+    },
+    "qMetaDef": {
+      "title": "Shared-device signals",
+      "description": "Signal Harbor metric contract; USD where applicable",
+      "tags": [
+        "Signal Harbor"
+      ]
+    }
+  },
+  {
+    "qInfo": {
+      "qId": "sh-measure-spike",
+      "qType": "measure"
+    },
+    "qMeasure": {
+      "qLabel": "Amount-spike signals",
+      "qDef": "Sum(AmountSpike)",
+      "qGrouping": "N",
+      "qNumFormat": {
+        "qType": "I",
+        "qFmt": "#,##0",
+        "qDec": ".",
+        "qThou": ","
+      }
+    },
+    "qMetaDef": {
+      "title": "Amount-spike signals",
+      "description": "Signal Harbor metric contract; USD where applicable",
+      "tags": [
+        "Signal Harbor"
+      ]
+    }
+  },
+  {
+    "qInfo": {
+      "qId": "sh-measure-border",
+      "qType": "measure"
+    },
+    "qMeasure": {
+      "qLabel": "Cross-border signals",
+      "qDef": "Sum(CrossBorder)",
+      "qGrouping": "N",
+      "qNumFormat": {
+        "qType": "I",
+        "qFmt": "#,##0",
+        "qDec": ".",
+        "qThou": ","
+      }
+    },
+    "qMetaDef": {
+      "title": "Cross-border signals",
+      "description": "Signal Harbor metric contract; USD where applicable",
+      "tags": [
+        "Signal Harbor"
+      ]
+    }
+  },
+  {
+    "qInfo": {
+      "qId": "sh-measure-events",
+      "qType": "measure"
+    },
+    "qMeasure": {
+      "qLabel": "Unique replay events",
+      "qDef": "Count(DISTINCT EventTransactionID)",
+      "qGrouping": "N",
+      "qNumFormat": {
+        "qType": "I",
+        "qFmt": "#,##0",
+        "qDec": ".",
+        "qThou": ","
+      }
+    },
+    "qMetaDef": {
+      "title": "Unique replay events",
+      "description": "Signal Harbor metric contract; USD where applicable",
+      "tags": [
+        "Signal Harbor"
+      ]
+    }
+  },
+  {
+    "qInfo": {
+      "qId": "sh-measure-eventalerts",
+      "qType": "measure"
+    },
+    "qMeasure": {
+      "qLabel": "Flagged replay events",
+      "qDef": "Count({<EventRiskScore={\">=55\"}>} DISTINCT EventTransactionID)",
+      "qGrouping": "N",
+      "qNumFormat": {
+        "qType": "I",
+        "qFmt": "#,##0",
+        "qDec": ".",
+        "qThou": ","
+      }
+    },
+    "qMetaDef": {
+      "title": "Flagged replay events",
+      "description": "Signal Harbor metric contract; USD where applicable",
+      "tags": [
+        "Signal Harbor"
+      ]
+    }
+  }
+]

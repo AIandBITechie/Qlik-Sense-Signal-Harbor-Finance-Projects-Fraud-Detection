@@ -1,0 +1,49 @@
+Sheet,Object,Type,Title,Dimensions,Expressions
+Finance overview,sh-finance-1,kpi,Approved volume,,Sum({<Decision={'Approved'}>} AmountCents)/100
+Finance overview,sh-finance-2,kpi,Confirmed net loss,,Sum(NetLossCents)/100
+Finance overview,sh-finance-3,linechart,Daily approved volume and loss,PaymentDate,Sum({<Decision={'Approved'}>} AmountCents)/100 | Sum(NetLossCents)/100
+Finance overview,sh-finance-4,barchart,Approved volume by channel,Channel,Sum({<Decision={'Approved'}>} AmountCents)/100
+Finance overview,sh-finance-5,barchart,Recoveries by region,Region,Sum(RecoveredCents)/100
+Finance overview,sh-finance-6,table,Payment ledger,TransactionID | PaymentDate | Channel | Decision | Outcome,Sum(AmountCents)/100 | Max(RiskScore)
+Fraud center,sh-fraud-1,kpi,Alerts,,"Count({<RiskScore={"">=$(vThreshold)""}>} DISTINCT TransactionID)"
+Fraud center,sh-fraud-2,kpi,Precision,,"Count({<Outcome={'Fraud'},RiskScore={"">=$(vThreshold)""}>} DISTINCT TransactionID)/Count({<Outcome={'Fraud','Legitimate'},RiskScore={"">=$(vThreshold)""}>} DISTINCT TransactionID)"
+Fraud center,sh-fraud-3,kpi,Recall,,"Count({<Outcome={'Fraud'},RiskScore={"">=$(vThreshold)""}>} DISTINCT TransactionID)/Count({<Outcome={'Fraud'}>} DISTINCT TransactionID)"
+Fraud center,sh-fraud-4,kpi,Pending,,Count({<Outcome={'Pending'}>} DISTINCT TransactionID)
+Fraud center,sh-fraud-5,barchart,Alerts by risk band,RiskBand,"Count({<RiskScore={"">=$(vThreshold)""}>} DISTINCT TransactionID)"
+Fraud center,sh-fraud-6,table,Alert evidence,TransactionID | AccountID | Reasons | Outcome,Max(RiskScore) | Sum(AmountCents)/100
+Investigation desk,sh-cases-1,kpi,Flagged known fraud,,"Count({<Outcome={'Fraud'},RiskScore={"">=$(vThreshold)""}>} DISTINCT TransactionID)"
+Investigation desk,sh-cases-2,kpi,Flagged legitimate,,"Count({<Outcome={'Legitimate'},RiskScore={"">=$(vThreshold)""}>} DISTINCT TransactionID)"
+Investigation desk,sh-cases-3,barchart,Alert workload by channel,Channel,"Count({<RiskScore={"">=$(vThreshold)""}>} DISTINCT TransactionID)"
+Investigation desk,sh-cases-4,barchart,Alert workload by region,Region,"Count({<RiskScore={"">=$(vThreshold)""}>} DISTINCT TransactionID)"
+Investigation desk,sh-cases-5,barchart,Alert workload by merchant,MerchantName,"Count({<RiskScore={"">=$(vThreshold)""}>} DISTINCT TransactionID)"
+Investigation desk,sh-cases-6,table,Case evidence - select RiskBand Review and High,TransactionID | AccountID | DeviceID | Reasons | Outcome,Max(RiskScore) | Sum(AmountCents)/100
+Detection lab,sh-policy-1,kpi,True positives,,"Count({<Outcome={'Fraud'},RiskScore={"">=$(vThreshold)""}>} DISTINCT TransactionID)"
+Detection lab,sh-policy-2,kpi,False positives,,"Count({<Outcome={'Legitimate'},RiskScore={"">=$(vThreshold)""}>} DISTINCT TransactionID)"
+Detection lab,sh-policy-3,kpi,False negatives,,"Count({<Outcome={'Fraud'},RiskScore={""<$(vThreshold)""}>} DISTINCT TransactionID)"
+Detection lab,sh-policy-4,kpi,True negatives,,"Count({<Outcome={'Legitimate'},RiskScore={""<$(vThreshold)""}>} DISTINCT TransactionID)"
+Detection lab,sh-policy-5,barchart,Score distribution,RiskScore,Count(DISTINCT TransactionID)
+Detection lab,sh-policy-6,table,Outcome trade-offs,Outcome,"Count({<RiskScore={"">=$(vThreshold)""}>} DISTINCT TransactionID) | Count(DISTINCT TransactionID) | Count({<Outcome={'Fraud'},RiskScore={"">=$(vThreshold)""}>} DISTINCT TransactionID)/Count({<Outcome={'Fraud','Legitimate'},RiskScore={"">=$(vThreshold)""}>} DISTINCT TransactionID) | Count({<Outcome={'Fraud'},RiskScore={"">=$(vThreshold)""}>} DISTINCT TransactionID)/Count({<Outcome={'Fraud'}>} DISTINCT TransactionID)"
+Device connections,sh-devices-1,kpi,Devices,,Count(DISTINCT DeviceID)
+Device connections,sh-devices-2,kpi,Accounts,,Count(DISTINCT AccountID)
+Device connections,sh-devices-3,barchart,Accounts by device,DeviceID,Count(DISTINCT AccountID)
+Device connections,sh-devices-4,barchart,Device alerts,DeviceID,"Count({<RiskScore={"">=$(vThreshold)""}>} DISTINCT TransactionID)"
+Device connections,sh-devices-5,barchart,Shared-device signals by channel,Channel,Sum(SharedDevice)
+Device connections,sh-devices-6,table,Device relationships,DeviceID | AccountID | TransactionID | Country,Max(RiskScore) | Sum(AmountCents)/100
+Event snapshot,sh-stream-1,kpi,Unique events,,Count(DISTINCT EventTransactionID)
+Event snapshot,sh-stream-2,kpi,Flagged events,,"Count({<EventRiskScore={"">=55""}>} DISTINCT EventTransactionID)"
+Event snapshot,sh-stream-3,barchart,Events by channel,EventChannel,Count(DISTINCT EventTransactionID)
+Event snapshot,sh-stream-4,barchart,Events by device,EventDeviceID,Count(DISTINCT EventTransactionID)
+Event snapshot,sh-stream-5,barchart,Events by score,EventRiskScore,Count(DISTINCT EventTransactionID)
+Event snapshot,sh-stream-6,table,Arrival evidence,EventTransactionID | EventTimestampUTC | EventReceivedUTC | EventDeviceID,Count(DISTINCT EventTransactionID)
+Data trust,sh-trust-1,kpi,Accepted attempts,,Count(DISTINCT TransactionID)
+Data trust,sh-trust-2,kpi,Pending outcomes,,Count({<Outcome={'Pending'}>} DISTINCT TransactionID)
+Data trust,sh-trust-3,barchart,Known vs pending,Outcome,Count(DISTINCT TransactionID)
+Data trust,sh-trust-4,barchart,Rules: cross-border by month,Month,Sum(CrossBorder)
+Data trust,sh-trust-5,barchart,Rules: velocity by month,Month,Sum(Velocity)
+Data trust,sh-trust-6,table,Validation audit,AuditMetric,Sum(AuditValue)
+Merchant performance,sh-merchant-1,kpi,Approved volume,,Sum({<Decision={'Approved'}>} AmountCents)/100
+Merchant performance,sh-merchant-2,kpi,Recovered funds,,Sum(RecoveredCents)/100
+Merchant performance,sh-merchant-3,barchart,Volume by sector,Sector,Sum({<Decision={'Approved'}>} AmountCents)/100
+Merchant performance,sh-merchant-4,barchart,Net loss by sector,Sector,Sum(NetLossCents)/100
+Merchant performance,sh-merchant-5,barchart,Alerts by sector,Sector,"Count({<RiskScore={"">=$(vThreshold)""}>} DISTINCT TransactionID)"
+Merchant performance,sh-merchant-6,table,Merchant scorecard,MerchantName | Sector,"Sum({<Decision={'Approved'}>} AmountCents)/100 | Sum(NetLossCents)/100 | Count({<RiskScore={"">=$(vThreshold)""}>} DISTINCT TransactionID)"

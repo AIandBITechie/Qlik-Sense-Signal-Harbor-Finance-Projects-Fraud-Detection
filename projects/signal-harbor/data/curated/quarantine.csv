@@ -1,0 +1,6 @@
+RowNumber,TransactionID,Reason
+752,BAD1,non-positive amount
+1778,BAD2,unknown account
+4614,BAD4,unsupported currency
+5211,BAD5,unknown merchant
+7950,BAD3,time data 'not-a-date' does not match format '%Y-%m-%dT%H:%M:%SZ'

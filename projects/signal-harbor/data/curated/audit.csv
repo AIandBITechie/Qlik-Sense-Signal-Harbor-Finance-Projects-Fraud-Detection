@@ -1,0 +1,10 @@
+AuditMetric,AuditValue
+RawRows,8695
+AcceptedRows,8680
+DuplicateRows,10
+QuarantineRows,5
+CapturedCents,75197369
+NetLossCents,11210194
+Alerts,91
+StreamArrivals,186
+StreamUnique,180

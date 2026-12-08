@@ -1,0 +1,10 @@
+{
+  "name": "signal-harbor-qlik-builder",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Optional native Qlik Cloud app builder; offline by default",
+  "scripts": {"check": "node create-app.mjs"},
+  "engines": {"node": ">=22"},
+  "dependencies": {"@qlik/api": "2.32.0"}
+}

@@ -1,0 +1,28 @@
+{
+  "seed": 87121,
+  "snapshot": "2026-11-30T23:59:59Z",
+  "audit": {
+    "RawRows": 8695,
+    "AcceptedRows": 8680,
+    "DuplicateRows": 10,
+    "QuarantineRows": 5,
+    "CapturedCents": 75197369,
+    "NetLossCents": 11210194,
+    "Alerts": 91,
+    "StreamArrivals": 186,
+    "StreamUnique": 180
+  },
+  "sha256": {
+    "data/curated/accounts.csv": "f7d7044b6be1f1c64d70f37b62835c93bdb3f4dee29ede8df9757b409a9be777",
+    "data/curated/audit.csv": "83ec135ee90e2911dab6104087457e2e0e00335260078e3f5e0ac93aa94e936f",
+    "data/curated/events.csv": "1f56dc14af3f71233c6facf40fb40038c0eb8109fd6f95cdb242f331120f3567",
+    "data/curated/merchants.csv": "05093af8cd1f76f396d4a1b813006a2c411c1e4e27550beef824594b92c6851f",
+    "data/curated/quarantine.csv": "52220266e5b45fce4c86bb2e92275334f69b0d58b0bf701424e14727273cb15e",
+    "data/curated/transactions.csv": "ba523371bcf67469400b297d40d561827887f7825322015a10fc077642eee2a4",
+    "data/raw/accounts.csv": "f7d7044b6be1f1c64d70f37b62835c93bdb3f4dee29ede8df9757b409a9be777",
+    "data/raw/events.jsonl": "2e522e450d80a21aa9df80e04f47e5f9621b8b2e0a72d9296f34f2af01daf6ac",
+    "data/raw/merchants.csv": "05093af8cd1f76f396d4a1b813006a2c411c1e4e27550beef824594b92c6851f",
+    "data/raw/outcomes.csv": "866ce801869b74f651ff707916649b43fbce920640c815c22e5bc251a0585d9c",
+    "data/raw/transactions.csv": "769b733e9ab812331ba4fc4ecee80e24a34161769c4dd6e538e920133b3f7353"
+  }
+}
